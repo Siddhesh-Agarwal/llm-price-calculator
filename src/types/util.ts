@@ -59,13 +59,13 @@ type PriceTableFields = {
 };
 
 export type {
-  Provider,
-  Unit,
-  Pricing,
-  ProviderDetails,
   IOUnits,
-  PriceTableProps,
   NumberInputProps,
-  SelectFieldProps,
   PriceTableFields,
+  PriceTableProps,
+  Pricing,
+  Provider,
+  ProviderDetails,
+  SelectFieldProps,
+  Unit,
 };

@@ -9,8 +9,11 @@
     "preview": "vite preview",
     "deploy": "vite build && wrangler deploy",
     "test": "vitest run",
-    "lint": "eslint .",
-    "sync:prices": "node scripts/sync-prices.mjs"
+    "lint": "biome check .",
+    "sync:prices": "node scripts/sync-prices.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check --write .",
+    "format": "biome format --write ."
   },
   "dependencies": {
     "@radix-ui/react-label": "^2.1.7",
@@ -30,17 +33,14 @@
     "tailwindcss": "^4.1.14"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
     "@cloudflare/vite-plugin": "^1.72.2",
-    "@eslint/eslintrc": "^3.3.1",
-    "@eslint/js": "^10.0.1",
     "@types/node": "^20.19.19",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "^6.3.1",
-    "eslint": "^9.36.0",
     "postcss": "^8.5.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0",
     "vite": "^8.4.2",
     "vitest": "^5.1.2",
     "wrangler": "^4.173.1"

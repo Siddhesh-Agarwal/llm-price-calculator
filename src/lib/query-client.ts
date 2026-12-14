@@ -1,10 +1,10 @@
-import { QueryClient } from '@tanstack/react-query'
+import { QueryClient } from "@tanstack/react-query";
 
-let browserClient: QueryClient | undefined
+let browserClient: QueryClient | undefined;
 
 export function getQueryClient(): QueryClient {
-  if (typeof window === 'undefined') {
-    return new QueryClient()
+  if (typeof window === "undefined") {
+    return new QueryClient();
   }
 
   browserClient ??= new QueryClient({
@@ -15,7 +15,7 @@ export function getQueryClient(): QueryClient {
         refetchOnWindowFocus: false,
       },
     },
-  })
+  });
 
-  return browserClient
+  return browserClient;
 }

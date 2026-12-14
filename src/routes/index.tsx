@@ -1,17 +1,20 @@
-import { createFileRoute } from '@tanstack/react-router'
-import { useQuery } from '@tanstack/react-query'
-import { useCallback, useMemo, useState } from 'react'
-import LoadingSkeleton from '@/components/LoadingSkeleton'
-import NumberInput from '@/components/NumberInput'
-import PriceTable from '@/components/PriceTableLayout'
-import SelectField from '@/components/SelectField'
-import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
-import { Input } from '@/components/ui/input'
-import { PROVIDERS } from '@/lib/prices'
-import type { IOUnits, ProviderDetails, Unit } from '@/types/util'
+import { useQuery } from "@tanstack/react-query";
+import { createFileRoute } from "@tanstack/react-router";
+import { useCallback, useMemo, useState } from "react";
+import LoadingSkeleton from "@/components/LoadingSkeleton";
+import NumberInput from "@/components/NumberInput";
+import PriceTable from "@/components/PriceTableLayout";
+import SelectField from "@/components/SelectField";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { Input } from "@/components/ui/input";
+import { PROVIDERS } from "@/lib/prices";
+import type { IOUnits, ProviderDetails, Unit } from "@/types/util";
 
 const UNIT_OPTIONS = ["Tokens", "Words", "Characters"] as const;
-const PROVIDER_OPTIONS = ["All", ...PROVIDERS.map((provider) => provider.label)] as const;
+const PROVIDER_OPTIONS = [
+  "All",
+  ...PROVIDERS.map((provider) => provider.label),
+] as const;
 
 type ProvidersResponse = {
   models: ProviderDetails[];
@@ -28,7 +31,8 @@ async function fetchProviders(): Promise<ProvidersResponse> {
   return {
     models,
     source: response.headers.get("X-Price-Source") ?? "upstream",
-    fetchedAt: response.headers.get("X-Prices-Fetched-At") ?? new Date().toISOString(),
+    fetchedAt:
+      response.headers.get("X-Prices-Fetched-At") ?? new Date().toISOString(),
     partial: (response.headers.get("X-Price-Partial") ?? "")
       .split(",")
       .filter(Boolean),
@@ -46,9 +50,9 @@ async function fetchCurrencyRates(): Promise<{
   return response.json();
 }
 
-export const Route = createFileRoute('/')({
+export const Route = createFileRoute("/")({
   component: App,
-})
+});
 
 function App() {
   const [unit, setUnit] = useState<Unit>("Tokens");
@@ -156,11 +160,11 @@ function App() {
     <div className="min-h-screen flex flex-col items-center justify-start">
       <main className="container mx-auto px-4">
         <p className="mb-4 text-justify px-2">
-          This calculator helps you estimate the cost of using various
-          language models. It calculates the cost based on the number of input
-          and output tokens along with the number of calls you make. The cost
-          is calculated in the currency of your choice. The input cost, output
-          cost, and total cost are calculated for each provider.
+          This calculator helps you estimate the cost of using various language
+          models. It calculates the cost based on the number of input and output
+          tokens along with the number of calls you make. The cost is calculated
+          in the currency of your choice. The input cost, output cost, and total
+          cost are calculated for each provider.
         </p>
         <p className="mb-4 text-justify px-2">
           To access the public API, please visit:{" "}
