@@ -22,7 +22,7 @@ const COPY_ANNOUNCEMENTS: Record<CopyStatus, string> = {
   failed: "Could not copy model id",
 };
 
-function ModelNameButton({ id, model }: { id: string; model: string }) {
+function ModelNameButton({ id, model }: { id?: string; model: string }) {
   const [status, setStatus] = useState<CopyStatus>("idle");
   const resetTimer = useRef<number | undefined>(undefined);
 
@@ -32,7 +32,7 @@ function ModelNameButton({ id, model }: { id: string; model: string }) {
     window.clearTimeout(resetTimer.current);
 
     try {
-      await navigator.clipboard.writeText(id);
+      await navigator.clipboard.writeText(id ?? "");
       setStatus("copied");
     } catch {
       setStatus("failed");
@@ -44,13 +44,26 @@ function ModelNameButton({ id, model }: { id: string; model: string }) {
     );
   }
 
+  if (!id) {
+    return (
+      <span
+        className="inline-block max-w-[9rem] truncate align-middle sm:max-w-[13rem] lg:max-w-[24rem]"
+        title={model}
+      >
+        {model}
+      </span>
+    );
+  }
+
   return (
     <span className="inline-flex max-w-full items-center">
       <button
         type="button"
         onClick={copyId}
-        title={COPY_TOOLTIPS[status]}
-        aria-label={`Copy model id: ${id}`}
+        title={
+          status === "idle" ? `${model} — copy model id` : COPY_TOOLTIPS[status]
+        }
+        aria-label={`${model}. Copy model id ${id}`}
         className="inline-block max-w-[9rem] cursor-copy truncate text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50 sm:max-w-[13rem] lg:max-w-[24rem]"
       >
         {model}

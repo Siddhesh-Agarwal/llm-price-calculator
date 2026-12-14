@@ -36,6 +36,17 @@ export function fromPricePayload(value: unknown): PricePayload | undefined {
 
   const { fetchedAt, models, partial } = value as Partial<PricePayload>;
   if (typeof fetchedAt !== "string" || !Array.isArray(models)) return undefined;
+  if (
+    !models.every(
+      (entry) =>
+        typeof entry === "object" &&
+        entry !== null &&
+        typeof (entry as { id?: unknown }).id === "string" &&
+        (entry as { id: string }).id.length > 0,
+    )
+  ) {
+    return undefined;
+  }
 
   return {
     fetchedAt,

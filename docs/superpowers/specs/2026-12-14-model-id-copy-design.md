@@ -57,6 +57,9 @@ the model name copy it.
 ## Not included
 
 - No visible id column, no per-row copy button, no toast.
+- No visible success/failure feedback on touch devices: the tooltip is the only cue, so a
+  tap copies silently (owner chose tooltip-only). Failures are announced to screen
+  readers only.
 - No id in the "Compare" pinning key.
 - No change to sorting.
 
