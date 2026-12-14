@@ -1,0 +1,105 @@
+[
+  {
+    "id": "openai/gpt-6.3-astra",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": {
+      "prompt": "0.000008",
+      "completion": "0.00004",
+      "overrides": [
+        { "min_prompt_tokens": 272000, "prompt": "0.000016", "completion": "0.00006" }
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-6.3-astra:batch",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": { "prompt": "0.000004", "completion": "0.00002" }
+  },
+  {
+    "id": "openai/gpt-free:free",
+    "name": "OpenAI: GPT Free",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": { "prompt": "0", "completion": "0" }
+  },
+  {
+    "id": "openai/gpt-zero",
+    "name": "OpenAI: GPT Zero",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": { "prompt": "0", "completion": "0" }
+  },
+  {
+    "id": "google/gemini-4-hydrogen",
+    "name": "Google: Gemini 4 Hydrogen",
+    "architecture": { "output_modalities": ["text", "image"] },
+    "pricing": { "prompt": "0.0000015", "completion": "0.000006" }
+  },
+  {
+    "id": "google/gemini-image-only",
+    "name": "Google: Gemini Image",
+    "architecture": { "output_modalities": ["image"] },
+    "pricing": { "prompt": "0.000001", "completion": "0.000002" }
+  },
+  {
+    "id": "google/gemini-3.8-flash",
+    "name": "Gemini 3.8 Flash",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": { "prompt": "0.000000825", "completion": "0.0000033" }
+  },
+  {
+    "id": "minimax/minimax-m4",
+    "name": "MiniMax: MiniMax M4",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.000004",
+      "overrides": [
+        { "min_prompt_tokens": 200000, "prompt": "0.0000016", "completion": "0.000008" }
+      ]
+    }
+  },
+  {
+    "id": "x-ai/grok-4.7",
+    "name": "SpaceXSI: Grok 4.7",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.00001",
+      "overrides": [
+        {
+          "utc_days": "1-5",
+          "utc_start": 0,
+          "utc_end": 8,
+          "prompt": "0.000001",
+          "completion": "0.000005"
+        }
+      ]
+    }
+  },
+  {
+    "id": "deepseek/deepseek-chat",
+    "name": "DeepSeek: DeepSeek Chat",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": { "prompt": "0.00000032", "completion": "0.0000011" }
+  },
+  {
+    "id": "z-ai/glm-5.4-tiers",
+    "name": "Z.ai: GLM 5.4 Tiers",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000004",
+      "overrides": [
+        { "min_prompt_tokens": 100000, "prompt": "0.000002", "completion": "0.000008" },
+        { "min_prompt_tokens": 500000, "prompt": "0.000004", "completion": "0.000016" }
+      ]
+    }
+  },
+  {
+    "id": "mistralai/mistral-large-4-0",
+    "name": "Mistral: Mistral Large 4",
+    "architecture": { "output_modalities": ["text"] },
+    "pricing": { "prompt": "0.0000007", "completion": "0.0000021" }
+  }
+]
