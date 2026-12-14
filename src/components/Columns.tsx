@@ -1,10 +1,66 @@
 import type { Column, ColumnDef } from "@tanstack/react-table";
 import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { formatCurrency } from "@/lib/utils";
 import type { PriceTableFields, Provider } from "@/types/util";
 import { Button } from "./ui/button";
 
 const PRECISION = 3;
+const COPY_FEEDBACK_MS = 1200;
+
+type CopyStatus = "idle" | "copied" | "failed";
+
+const COPY_TOOLTIPS: Record<CopyStatus, string> = {
+  idle: "Copy model id",
+  copied: "Copied",
+  failed: "Copy failed",
+};
+
+const COPY_ANNOUNCEMENTS: Record<CopyStatus, string> = {
+  idle: "",
+  copied: "Model id copied",
+  failed: "Could not copy model id",
+};
+
+function ModelNameButton({ id, model }: { id: string; model: string }) {
+  const [status, setStatus] = useState<CopyStatus>("idle");
+  const resetTimer = useRef<number | undefined>(undefined);
+
+  useEffect(() => () => window.clearTimeout(resetTimer.current), []);
+
+  async function copyId() {
+    window.clearTimeout(resetTimer.current);
+
+    try {
+      await navigator.clipboard.writeText(id);
+      setStatus("copied");
+    } catch {
+      setStatus("failed");
+    }
+
+    resetTimer.current = window.setTimeout(
+      () => setStatus("idle"),
+      COPY_FEEDBACK_MS,
+    );
+  }
+
+  return (
+    <span className="inline-flex max-w-full items-center">
+      <button
+        type="button"
+        onClick={copyId}
+        title={COPY_TOOLTIPS[status]}
+        aria-label={`Copy model id: ${id}`}
+        className="inline-block max-w-[9rem] cursor-copy truncate text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50 sm:max-w-[13rem] lg:max-w-[24rem]"
+      >
+        {model}
+      </button>
+      <span className="sr-only" aria-live="polite">
+        {COPY_ANNOUNCEMENTS[status]}
+      </span>
+    </span>
+  );
+}
 
 function providerDot(provider: Provider): string {
   switch (provider) {
@@ -82,12 +138,10 @@ export function getColumns(currency: string) {
       accessorKey: "model",
       header: ({ column }) => <SortHeader column={column} label="Model" />,
       cell: (data) => (
-        <span
-          className="inline-block max-w-[9rem] truncate align-middle sm:max-w-[13rem] lg:max-w-[24rem]"
-          title={data.row.original.model}
-        >
-          {data.row.original.model}
-        </span>
+        <ModelNameButton
+          id={data.row.original.id}
+          model={data.row.original.model}
+        />
       ),
     },
     {

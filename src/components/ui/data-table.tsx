@@ -135,8 +135,12 @@ export function DataTable<TData, TValue>({
         .trim()
         .toLowerCase();
       if (!needle) return true;
-      const original = row.original as { provider?: string; model?: string };
-      return `${original.provider ?? ""} ${original.model ?? ""}`
+      const original = row.original as {
+        provider?: string;
+        model?: string;
+        id?: string;
+      };
+      return `${original.provider ?? ""} ${original.model ?? ""} ${original.id ?? ""}`
         .toLowerCase()
         .includes(needle);
     },
