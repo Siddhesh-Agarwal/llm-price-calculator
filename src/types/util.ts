@@ -32,6 +32,8 @@ type PriceTableProps = {
   currency: string;
   ioUnits: IOUnits;
   conversionRate: number;
+  providerFilter?: string;
+  globalFilter?: string;
 };
 
 type NumberInputProps = {

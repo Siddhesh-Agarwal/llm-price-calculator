@@ -16,16 +16,20 @@ export default function PriceTable({
   unit,
   ioUnits,
   conversionRate,
+  providerFilter = "",
+  globalFilter = "",
 }: PriceTableProps) {
   const { inputUnits, outputUnits, numberOfCalls } = ioUnits;
 
-  // Memoize expensive calculations
   const tableData: PriceTableFields[] = useMemo(() => {
     if (!providers || providers.length === 0) return [];
 
     const tokensPerUnit = TOKEN_CONVERSION_RATES[unit];
+    const visibleProviders = providerFilter
+      ? providers.filter((provider) => provider.name === providerFilter)
+      : providers;
 
-    return providers.map((provider) => {
+    return visibleProviders.map((provider) => {
       const baseCostMultiplier = tokensPerUnit * conversionRate * numberOfCalls;
       const inputCost =
         provider.price.inputCostInDollarsPerMillionTokens *
@@ -44,7 +48,17 @@ export default function PriceTable({
         totalCost: formatCost(inputCost + outputCost, PRECISION),
       };
     });
-  }, [providers, unit, inputUnits, outputUnits, numberOfCalls, conversionRate]);
+  }, [
+    providers,
+    unit,
+    inputUnits,
+    outputUnits,
+    numberOfCalls,
+    conversionRate,
+    providerFilter,
+  ]);
 
-  return <DataTable columns={columns} data={tableData} />;
+  return (
+    <DataTable columns={columns} data={tableData} globalFilter={globalFilter} />
+  );
 }

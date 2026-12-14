@@ -1,8 +1,7 @@
-"use client";
-
 import {
   flexRender,
   getCoreRowModel,
+  getFilteredRowModel,
   getSortedRowModel,
   useReactTable,
 } from "@tanstack/react-table";
@@ -21,21 +20,33 @@ import { useState } from "react";
 interface DataTableProps<TData, TValue> {
   columns: ColumnDef<TData, TValue>[];
   data: TData[];
+  globalFilter?: string;
 }
 
 export function DataTable<TData, TValue>({
   columns,
   data,
+  globalFilter = "",
 }: DataTableProps<TData, TValue>) {
   const [sorting, setSorting] = useState<SortingState>([]);
   const table = useReactTable({
     data,
     columns,
     getCoreRowModel: getCoreRowModel(),
+    getFilteredRowModel: getFilteredRowModel(),
     onSortingChange: setSorting,
     getSortedRowModel: getSortedRowModel(),
+    globalFilterFn: (row, _columnId, filterValue) => {
+      const needle = String(filterValue ?? "").trim().toLowerCase();
+      if (!needle) return true;
+      const original = row.original as { provider?: string; model?: string };
+      return `${original.provider ?? ""} ${original.model ?? ""}`
+        .toLowerCase()
+        .includes(needle);
+    },
     state: {
       sorting,
+      globalFilter,
     },
   });
 
