@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.output/
+.wrangler/
+.tanstack/
+src/routeTree.gen.ts
+.superpowers/
+dist/
