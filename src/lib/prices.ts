@@ -57,8 +57,20 @@ function thresholdLabel(minPromptTokens: number): string {
   return `${minPromptTokens / 1000}K`
 }
 
-export function normalizeModels(raw: RawModel[]): ProviderDetails[] {
-  const seen = new Set<string>()
+export function parseUpstream(payload: unknown): RawModel[] {
+  const data =
+    typeof payload === 'object' && payload !== null
+      ? (payload as { data?: unknown }).data
+      : undefined
+
+  if (!Array.isArray(data)) {
+    throw new Error('upstream payload is not a model list')
+  }
+
+  return data as RawModel[]
+}
+
+export function normalizeModels(raw: RawModel[]): ProviderDetails[] {  const seen = new Set<string>()
   const rows: ProviderDetails[] = []
 
   for (const model of raw) {
@@ -116,12 +128,33 @@ export function normalizeModels(raw: RawModel[]): ProviderDetails[] {
     }
   }
 
+  return sortModels(rows)
+}
+
+function sortModels(rows: ProviderDetails[]): ProviderDetails[] {
   return rows.sort((a, b) => {
     const byProvider =
       (PROVIDER_ORDER.get(a.name) ?? 0) - (PROVIDER_ORDER.get(b.name) ?? 0)
     if (byProvider !== 0) return byProvider
     return a.model.localeCompare(b.model)
   })
+}
+
+export function mergeSnapshot(
+  live: ProviderDetails[],
+  snapshot: ProviderDetails[],
+): { models: ProviderDetails[]; partial: string[] } {
+  const present = new Set(live.map((entry) => entry.name))
+  const missing = PROVIDERS.map((provider) => provider.label).filter(
+    (label) => !present.has(label),
+  )
+
+  if (missing.length === 0) {
+    return { models: live, partial: [] }
+  }
+
+  const backfill = snapshot.filter((entry) => missing.includes(entry.name))
+  return { models: sortModels([...live, ...backfill]), partial: missing }
 }
 
 export function isHealthy(models: ProviderDetails[]): boolean {

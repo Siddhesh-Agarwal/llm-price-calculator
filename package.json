@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "deploy": "vite build && wrangler deploy",
     "test": "vitest run",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "sync:prices": "node scripts/sync-prices.mjs"
   },
   "dependencies": {
     "@radix-ui/react-label": "^2.1.7",

@@ -1,0 +1,1933 @@
+{
+  "fetchedAt": "2026-12-14T03:53:23.217Z",
+  "models": [
+    {
+      "name": "OpenAI",
+      "model": "GPT Audio",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT Audio Mini",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.6,
+        "outputCostInDollarsPerMillionTokens": 2.4
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT Chat Latest",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 30
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 8
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4.1 Mini",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.4,
+        "outputCostInDollarsPerMillionTokens": 1.6
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4.1 Nano",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1,
+        "outputCostInDollarsPerMillionTokens": 0.4
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4o",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4o (2024-05-13)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4o (2024-08-06)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4o (2024-11-20)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4o-mini",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.6
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-4o-mini (2024-07-18)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.6
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5 Mini",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 2
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5 Nano",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.05,
+        "outputCostInDollarsPerMillionTokens": 0.4
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.1-Codex",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.1-Codex-Max",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.1-Codex-Mini",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 2
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.2",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.75,
+        "outputCostInDollarsPerMillionTokens": 14
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.2 Chat",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.75,
+        "outputCostInDollarsPerMillionTokens": 14
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.2 Pro",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 21,
+        "outputCostInDollarsPerMillionTokens": 168
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.2-Codex",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.75,
+        "outputCostInDollarsPerMillionTokens": 14
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.3-Codex",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.75,
+        "outputCostInDollarsPerMillionTokens": 14
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.4 (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.4 (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 22.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.4 Image 2",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 8,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.4 Mini",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.75,
+        "outputCostInDollarsPerMillionTokens": 4.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.4 Nano",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 1.25
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.4 Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 30,
+        "outputCostInDollarsPerMillionTokens": 180
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.4 Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 60,
+        "outputCostInDollarsPerMillionTokens": 270
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.5 (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 30
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.5 (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 45
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.5 Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 30,
+        "outputCostInDollarsPerMillionTokens": 180
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.5 Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 60,
+        "outputCostInDollarsPerMillionTokens": 270
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Cyber (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 12.5,
+        "outputCostInDollarsPerMillionTokens": 75
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Cyber (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 25,
+        "outputCostInDollarsPerMillionTokens": 112.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Luna (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 1.2
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Luna (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.4,
+        "outputCostInDollarsPerMillionTokens": 1.8
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Luna Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 1.2
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Luna Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.4,
+        "outputCostInDollarsPerMillionTokens": 1.8
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Sol (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5.5,
+        "outputCostInDollarsPerMillionTokens": 33
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Sol (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 11,
+        "outputCostInDollarsPerMillionTokens": 49.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Sol Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 30
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Sol Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 45
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Terra (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Terra (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 18
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Terra Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-5.6 Terra Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 18
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Astra (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 50
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Astra (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 20,
+        "outputCostInDollarsPerMillionTokens": 75
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Astra Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 50
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Astra Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 20,
+        "outputCostInDollarsPerMillionTokens": 75
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Luna (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1,
+        "outputCostInDollarsPerMillionTokens": 0.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Luna (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 0.75
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Luna Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1,
+        "outputCostInDollarsPerMillionTokens": 0.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Luna Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 0.75
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Sol (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Sol (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Sol Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6 Sol Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Sol (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Sol (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Sol Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Sol Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Terra (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1,
+        "outputCostInDollarsPerMillionTokens": 5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Terra (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 7.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Terra Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1,
+        "outputCostInDollarsPerMillionTokens": 5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.1 Terra Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 7.5
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Astra (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 8,
+        "outputCostInDollarsPerMillionTokens": 40
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Astra (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 16,
+        "outputCostInDollarsPerMillionTokens": 60
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Astra Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 8,
+        "outputCostInDollarsPerMillionTokens": 40
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Astra Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 16,
+        "outputCostInDollarsPerMillionTokens": 60
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Sol (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Sol (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Sol Pro (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.2 Sol Pro (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.3 Astra (<= 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 8,
+        "outputCostInDollarsPerMillionTokens": 40
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.3 Astra (> 272K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 16,
+        "outputCostInDollarsPerMillionTokens": 60
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "gpt-oss-120b",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.09,
+        "outputCostInDollarsPerMillionTokens": 0.36
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "gpt-oss-20b",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.03,
+        "outputCostInDollarsPerMillionTokens": 0.13
+      }
+    },
+    {
+      "name": "OpenAI",
+      "model": "gpt-oss-safeguard-20b",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.17,
+        "outputCostInDollarsPerMillionTokens": 0.36
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Fable 5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 50
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Fable 5.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 50
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Fable 5.2",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 8,
+        "outputCostInDollarsPerMillionTokens": 40
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Haiku 4.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1,
+        "outputCostInDollarsPerMillionTokens": 5
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Haiku 5.5 (<= 100K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1,
+        "outputCostInDollarsPerMillionTokens": 0.5
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Haiku 5.5 (> 100K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.5,
+        "outputCostInDollarsPerMillionTokens": 2.5
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Mythos 5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 50
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Mythos 5.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 10,
+        "outputCostInDollarsPerMillionTokens": 50
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Mythos 5.2",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 8,
+        "outputCostInDollarsPerMillionTokens": 40
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Opus 4.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 15,
+        "outputCostInDollarsPerMillionTokens": 75
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Opus 4.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 25
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Opus 4.6",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 25
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Opus 4.7",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 25
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Opus 4.8",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 25
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Opus 5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 5,
+        "outputCostInDollarsPerMillionTokens": 25
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Opus 5.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 20
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Sonnet 4.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 3,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Sonnet 4.6",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 3,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Sonnet 5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "Claude",
+      "model": "Claude Sonnet 5.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 2.5 Flash Lite",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1,
+        "outputCostInDollarsPerMillionTokens": 0.4
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 2.5 Pro Preview 06-05 (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 10
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 2.5 Pro Preview 06-05 (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3 Flash Preview",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.5,
+        "outputCostInDollarsPerMillionTokens": 3
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.1 Flash Lite",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 1.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.1 Flash Lite Preview",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 1.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.1 Pro Preview (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.1 Pro Preview (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 18
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.1 Pro Preview Custom Tools (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.1 Pro Preview Custom Tools (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 18
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.5 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.5,
+        "outputCostInDollarsPerMillionTokens": 9
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.5 Flash Lite",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 2.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.6 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.75,
+        "outputCostInDollarsPerMillionTokens": 3.75
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.7 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.75,
+        "outputCostInDollarsPerMillionTokens": 3.75
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 3.8 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.825,
+        "outputCostInDollarsPerMillionTokens": 4.125
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 4 Argon",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 20
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 4 Carbon",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 20
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 4 Hydrogen",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.5,
+        "outputCostInDollarsPerMillionTokens": 7.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini 4 Neon",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 3,
+        "outputCostInDollarsPerMillionTokens": 15
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini Omni 1.1 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.5,
+        "outputCostInDollarsPerMillionTokens": 9
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemini Omni 1.2 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.5,
+        "outputCostInDollarsPerMillionTokens": 9
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemma 2 27B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.65,
+        "outputCostInDollarsPerMillionTokens": 0.65
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemma 3 12B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.05,
+        "outputCostInDollarsPerMillionTokens": 0.15
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemma 3 27B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.08,
+        "outputCostInDollarsPerMillionTokens": 0.16
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemma 3 4B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.05,
+        "outputCostInDollarsPerMillionTokens": 0.1
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemma 4 26B A4B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.0675,
+        "outputCostInDollarsPerMillionTokens": 0.2025
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Gemma 4 31B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 0.4
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana (Gemini 2.5 Flash Image)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 2.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.5,
+        "outputCostInDollarsPerMillionTokens": 3
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.5,
+        "outputCostInDollarsPerMillionTokens": 3
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 1.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana 2.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.5,
+        "outputCostInDollarsPerMillionTokens": 7.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana 3",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.5,
+        "outputCostInDollarsPerMillionTokens": 7.5
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "Google",
+      "model": "Nano Banana Pro (Gemini 3 Pro Image)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "Moonshot",
+      "model": "Kimi K2.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.5,
+        "outputCostInDollarsPerMillionTokens": 2.5
+      }
+    },
+    {
+      "name": "Moonshot",
+      "model": "Kimi K2.6",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.65,
+        "outputCostInDollarsPerMillionTokens": 3.41
+      }
+    },
+    {
+      "name": "Moonshot",
+      "model": "Kimi K2.7 Code",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.63,
+        "outputCostInDollarsPerMillionTokens": 3.5
+      }
+    },
+    {
+      "name": "Moonshot",
+      "model": "Kimi K3",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.5,
+        "outputCostInDollarsPerMillionTokens": 7.5
+      }
+    },
+    {
+      "name": "Moonshot",
+      "model": "Kimi K3.1 Pro",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.23,
+        "outputCostInDollarsPerMillionTokens": 8.1
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V3",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.32,
+        "outputCostInDollarsPerMillionTokens": 0.89
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V3 0324",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 1
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V3.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 0.95
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V3.1 Terminus",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.27,
+        "outputCostInDollarsPerMillionTokens": 1
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V3.2",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.28,
+        "outputCostInDollarsPerMillionTokens": 0.42
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V3.2 Exp",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.27,
+        "outputCostInDollarsPerMillionTokens": 0.41
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V4 Flash 0423",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.09,
+        "outputCostInDollarsPerMillionTokens": 0.18
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V4 Flash 0731",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.06,
+        "outputCostInDollarsPerMillionTokens": 0.18
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V4 Flash Vision Exp",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2156,
+        "outputCostInDollarsPerMillionTokens": 0.6468
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V4 Pro 0423",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.89,
+        "outputCostInDollarsPerMillionTokens": 1.5069
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V4 Pro 0813",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.55,
+        "outputCostInDollarsPerMillionTokens": 2
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V4.1 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.05,
+        "outputCostInDollarsPerMillionTokens": 0.48
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 1.2
+      }
+    },
+    {
+      "name": "Deepseek",
+      "model": "R1 0528",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.5,
+        "outputCostInDollarsPerMillionTokens": 2.15
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen-Plus (<= 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.26,
+        "outputCostInDollarsPerMillionTokens": 0.78
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen-Plus (> 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.78,
+        "outputCostInDollarsPerMillionTokens": 2.34
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen2.5 72B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.36,
+        "outputCostInDollarsPerMillionTokens": 0.4
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen2.5 Coder 32B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.66,
+        "outputCostInDollarsPerMillionTokens": 1
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen2.5 VL 72B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.8,
+        "outputCostInDollarsPerMillionTokens": 1
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 14B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.12,
+        "outputCostInDollarsPerMillionTokens": 0.24
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 235B A22B Instruct 2507",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.09,
+        "outputCostInDollarsPerMillionTokens": 0.55
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 30B A3B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.12,
+        "outputCostInDollarsPerMillionTokens": 0.5
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 30B A3B Instruct 2507",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1,
+        "outputCostInDollarsPerMillionTokens": 0.3
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 32B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.08,
+        "outputCostInDollarsPerMillionTokens": 0.28
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 Coder 30B A3B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.6
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 Coder 480B A35B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 1
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 Coder Flash (<= 32K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.195,
+        "outputCostInDollarsPerMillionTokens": 0.975
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 Coder Flash (> 128K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.52,
+        "outputCostInDollarsPerMillionTokens": 2.6
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 Coder Flash (> 32K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.325,
+        "outputCostInDollarsPerMillionTokens": 1.625
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 Coder Next",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.12,
+        "outputCostInDollarsPerMillionTokens": 0.8
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 Next 80B A3B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.09,
+        "outputCostInDollarsPerMillionTokens": 1.1
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 VL 235B A22B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 0.88
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 VL 30B A3B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.6
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3 VL 8B Instruct",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.25,
+        "outputCostInDollarsPerMillionTokens": 0.75
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5 397B A17B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.6,
+        "outputCostInDollarsPerMillionTokens": 3.6
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5 Plus 2026-02-15 (<= 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.26,
+        "outputCostInDollarsPerMillionTokens": 1.56
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5 Plus 2026-02-15 (> 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.325,
+        "outputCostInDollarsPerMillionTokens": 1.95
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5 Plus 2026-04-20 (<= 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 1.8
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5 Plus 2026-04-20 (> 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.375,
+        "outputCostInDollarsPerMillionTokens": 2.25
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5-122B-A10B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.26,
+        "outputCostInDollarsPerMillionTokens": 2.08
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5-27B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.26,
+        "outputCostInDollarsPerMillionTokens": 2.6
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5-35B-A3B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.14,
+        "outputCostInDollarsPerMillionTokens": 1
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5-9B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.085,
+        "outputCostInDollarsPerMillionTokens": 0.125
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.5-Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.065,
+        "outputCostInDollarsPerMillionTokens": 0.26
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.6 27B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.32,
+        "outputCostInDollarsPerMillionTokens": 3.2
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.6 35B A3B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.117,
+        "outputCostInDollarsPerMillionTokens": 0.878
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.6 Flash (<= 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1875,
+        "outputCostInDollarsPerMillionTokens": 1.125
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.6 Flash (> 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.75,
+        "outputCostInDollarsPerMillionTokens": 3
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.6 Plus (<= 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.325,
+        "outputCostInDollarsPerMillionTokens": 1.95
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.6 Plus (> 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.3,
+        "outputCostInDollarsPerMillionTokens": 3.9
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.7 Flash (<= 32K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.03,
+        "outputCostInDollarsPerMillionTokens": 0.13
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.7 Flash (> 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 0.8
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.7 Flash (> 32K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.1,
+        "outputCostInDollarsPerMillionTokens": 0.4
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.7 Max",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.475,
+        "outputCostInDollarsPerMillionTokens": 4.425
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.7 Plus (<= 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2208,
+        "outputCostInDollarsPerMillionTokens": 0.8808
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.7 Plus (> 256K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.6608,
+        "outputCostInDollarsPerMillionTokens": 2.6408
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.8 2.4T A95B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 6
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.8 27B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.45,
+        "outputCostInDollarsPerMillionTokens": 3
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.8 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.47
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.8 Max (0902)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 6
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.8 Max Prime",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen3.8 Omni Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.47
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen4 35B A3B",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.024,
+        "outputCostInDollarsPerMillionTokens": 0.144
+      }
+    },
+    {
+      "name": "Qwen",
+      "model": "Qwen4 Max",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.425,
+        "outputCostInDollarsPerMillionTokens": 4.275
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 4.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.6,
+        "outputCostInDollarsPerMillionTokens": 2.2
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 4.5 Air",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.2,
+        "outputCostInDollarsPerMillionTokens": 1.1
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 4.5V",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.6,
+        "outputCostInDollarsPerMillionTokens": 1.8
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 4.6",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.5,
+        "outputCostInDollarsPerMillionTokens": 2
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 4.6V",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 0.9
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 4.7",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.6,
+        "outputCostInDollarsPerMillionTokens": 2.2
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 4.7 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.0605,
+        "outputCostInDollarsPerMillionTokens": 0.4
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1,
+        "outputCostInDollarsPerMillionTokens": 3.2
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5 Turbo",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.2,
+        "outputCostInDollarsPerMillionTokens": 4
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.1",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.4,
+        "outputCostInDollarsPerMillionTokens": 4.4
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.2",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.62,
+        "outputCostInDollarsPerMillionTokens": 2.42
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.3",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.0697,
+        "outputCostInDollarsPerMillionTokens": 1.4
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.3 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.074,
+        "outputCostInDollarsPerMillionTokens": 0.24
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.3 FlashX",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.37,
+        "outputCostInDollarsPerMillionTokens": 1.25
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.3 FlashX Legal",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.37,
+        "outputCostInDollarsPerMillionTokens": 1.25
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.3 Prime",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.68,
+        "outputCostInDollarsPerMillionTokens": 5.28
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5.4",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.4,
+        "outputCostInDollarsPerMillionTokens": 4.4
+      }
+    },
+    {
+      "name": "Z.ai",
+      "model": "GLM 5V Turbo",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.2,
+        "outputCostInDollarsPerMillionTokens": 4
+      }
+    },
+    {
+      "name": "MiniMax",
+      "model": "MiniMax M2.5",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 1.2
+      }
+    },
+    {
+      "name": "MiniMax",
+      "model": "MiniMax M2.7",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.6,
+        "outputCostInDollarsPerMillionTokens": 1.8
+      }
+    },
+    {
+      "name": "MiniMax",
+      "model": "MiniMax M3",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.3,
+        "outputCostInDollarsPerMillionTokens": 1.2
+      }
+    },
+    {
+      "name": "MiniMax",
+      "model": "MiniMax M3.1 Flash",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.6
+      }
+    },
+    {
+      "name": "MiniMax",
+      "model": "MiniMax M4",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 0.8,
+        "outputCostInDollarsPerMillionTokens": 3.1
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.20 (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 2.5
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.20 (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 5
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.20 Multi-Agent (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 2.5
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.20 Multi-Agent (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 5
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.3 (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 1.25,
+        "outputCostInDollarsPerMillionTokens": 2.5
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.3 (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2.5,
+        "outputCostInDollarsPerMillionTokens": 5
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.5 (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 6
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.5 (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.6 (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 6
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.6 (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.7 (<= 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 2,
+        "outputCostInDollarsPerMillionTokens": 6
+      }
+    },
+    {
+      "name": "xAI",
+      "model": "Grok 4.7 (> 200K)",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 4,
+        "outputCostInDollarsPerMillionTokens": 12
+      }
+    }
+  ]
+}

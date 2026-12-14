@@ -1,9 +1,27 @@
 import { describe, expect, it } from 'vitest'
 import fixture from '@/data/openrouter.fixture.json'
-import { PROVIDERS, isHealthy, normalizeModels, roundPrice } from '@/lib/prices'
+import {
+  PROVIDERS,
+  isHealthy,
+  mergeSnapshot,
+  normalizeModels,
+  parseUpstream,
+  roundPrice,
+} from '@/lib/prices'
 import type { ProviderDetails } from '@/types/util'
 
 const models = normalizeModels(fixture)
+
+function row(name: ProviderDetails['name'], model: string): ProviderDetails {
+  return {
+    name,
+    model,
+    price: {
+      inputCostInDollarsPerMillionTokens: 1,
+      outputCostInDollarsPerMillionTokens: 2,
+    },
+  }
+}
 
 function rows(count: number): ProviderDetails[] {
   return Array.from({ length: count }, (_, index) => ({
@@ -107,6 +125,53 @@ describe('normalizeModels', () => {
 
     const openai = models.filter((entry) => entry.name === 'OpenAI').map((entry) => entry.model)
     expect(openai).toEqual([...openai].sort())
+  })
+})
+
+describe('mergeSnapshot', () => {
+  it('backfills a single missing provider', () => {
+    const live = PROVIDERS.filter((provider) => provider.label !== 'Moonshot').map(
+      (provider) => row(provider.label, 'only-model'),
+    )
+    const snapshot = [row('Moonshot', 'kimi-k3'), row('Moonshot', 'kimi-k2.6')]
+
+    const merged = mergeSnapshot(live, snapshot)
+
+    expect(merged.models.map((entry) => `${entry.name}:${entry.model}`)).toEqual([
+      'OpenAI:only-model',
+      'Claude:only-model',
+      'Google:only-model',
+      'Moonshot:kimi-k2.6',
+      'Moonshot:kimi-k3',
+      'Deepseek:only-model',
+      'Qwen:only-model',
+      'Z.ai:only-model',
+      'MiniMax:only-model',
+      'xAI:only-model',
+    ])
+    expect(merged.partial).toEqual(['Moonshot'])
+  })
+
+  it('leaves live data untouched when every provider is present', () => {
+    const live = PROVIDERS.map((provider) => row(provider.label, 'only-model'))
+    const merged = mergeSnapshot(live, [row('Moonshot', 'stale-model')])
+
+    expect(merged.models).toHaveLength(PROVIDERS.length)
+    expect(merged.models.some((entry) => entry.model === 'stale-model')).toBe(false)
+    expect(merged.partial).toEqual([])
+  })
+})
+
+describe('parseUpstream', () => {
+  it('unwraps the data envelope', () => {
+    const payload = { data: [{ id: 'openai/gpt-5', name: 'OpenAI: GPT-5' }] }
+    expect(parseUpstream(payload)).toHaveLength(1)
+  })
+
+  it('throws when the payload is not an object with a data array', () => {
+    expect(() => parseUpstream('<html>rate limited</html>')).toThrow(/upstream/i)
+    expect(() => parseUpstream({ error: 'nope' })).toThrow(/upstream/i)
+    expect(() => parseUpstream({ data: 'nope' })).toThrow(/upstream/i)
   })
 })
 

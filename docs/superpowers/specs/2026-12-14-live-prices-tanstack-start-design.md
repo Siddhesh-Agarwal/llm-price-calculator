@@ -40,7 +40,8 @@ Table, and wants the data to come from a live upstream rather than a build artif
 ## Constraints
 
 - Upstream: `GET https://openrouter.ai/api/v1/models`. Public, no auth, CORS `*`,
-  466 models, ~908 KB.
+  466 models, ~908 KB. The body is a `{ data: [...] }` envelope, not a bare array;
+  anything else must be treated as a broken response.
 - `pricing.prompt` / `pricing.completion` are USD-per-token strings.
   `pricing.overrides[]` may hold token tiers (`min_prompt_tokens`) or time-window
   discounts (`utc_days` / `utc_start` / `utc_end`).
