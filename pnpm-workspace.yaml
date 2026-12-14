@@ -1,7 +1,4 @@
-allowBuilds:
-  esbuild: true
-  lightningcss: true
-  sharp: true
-  workerd: true
+engineStrict: true
+dangerouslyAllowAllBuilds: true
 packages:
   - .
