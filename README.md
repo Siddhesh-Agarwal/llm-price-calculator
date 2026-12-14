@@ -33,7 +33,7 @@ pnpm sync:prices
 ## Stack
 
 TanStack Start (React 19, Vite 8) on Cloudflare Workers via `@cloudflare/vite-plugin`,
-TanStack Router, TanStack Query, TanStack Table, Tailwind CSS v4, Vitest.
+TanStack Router, TanStack Query, TanStack Table, Tailwind CSS v4.
 
 ## Commands
 
@@ -42,27 +42,32 @@ pnpm install
 pnpm dev        # vite dev on :3000
 pnpm build      # production build into dist/
 pnpm preview    # run the built worker locally on :4173
-pnpm test       # vitest
 pnpm lint
 pnpm deploy     # build + wrangler deploy (worker: llm-price-calculator)
 ```
 
 ## Public API
 
-`GET /api` returns:
+`GET /api` returns a snapshot-shaped payload:
 
 ```json
-[
-  {
-    "name": "OpenAI",
-    "model": "GPT-6.3 Astra",
-    "price": {
-      "inputCostInDollarsPerMillionTokens": 8,
-      "outputCostInDollarsPerMillionTokens": 40
+{
+  "fetchedAt": "2026-12-14T03:53:23.217Z",
+  "models": [
+    {
+      "name": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "price": {
+        "inputCostInDollarsPerMillionTokens": 8,
+        "outputCostInDollarsPerMillionTokens": 40
+      }
     }
-  }
-]
+  ]
+}
 ```
+
+When one or more providers had to be backfilled from the snapshot, the body also
+includes `partial: ["Provider", ...]`.
 
 Response headers: `X-Price-Source` (`upstream` or `snapshot`), `X-Prices-Fetched-At`
 (ISO timestamp of the upstream read), and `X-Price-Partial` (comma-separated providers

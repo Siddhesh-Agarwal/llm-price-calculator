@@ -146,18 +146,17 @@ Remove: `app/`, `next.config.ts`, `open-next.config.ts`, `cloudflare-env.d.ts`,
 `postcss.config.mjs`.
 
 Add: `vite.config.ts`, `src/router.tsx`, `src/routes/{__root,index,api}.tsx`,
-`src/lib/prices.ts`, `src/lib/prices.test.ts`, `src/data/models.snapshot.json`,
+`src/lib/prices.ts`, `src/data/models.snapshot.json`,
 `src/data/openrouter.fixture.json`, `scripts/sync-prices.mjs`, `wrangler.jsonc`.
 
 Dependencies out: `next`, `@opennextjs/cloudflare`, `eslint-config-next`,
 `@tailwindcss/postcss`.
 
 Dependencies in: `@tanstack/react-start`, `@tanstack/react-router`, `vite`,
-`@vitejs/plugin-react`, `@cloudflare/vite-plugin`, `@tailwindcss/vite`, `vitest`.
+`@vitejs/plugin-react`, `@cloudflare/vite-plugin`, `@tailwindcss/vite`.
 
 Scripts: `dev: vite dev`, `build: vite build`, `deploy: vite build && wrangler deploy`,
-`preview: vite build && wrangler dev`, `sync:prices: node scripts/sync-prices.mjs`,
-`test: vitest run`.
+`preview: vite build && wrangler dev`, `sync:prices: node scripts/sync-prices.mjs`.
 
 ## Deploy
 

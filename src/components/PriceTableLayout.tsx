@@ -1,15 +1,16 @@
 import { useMemo } from "react";
-import { formatCost } from "@/lib/utils";
 import type { PriceTableFields, PriceTableProps } from "@/types/util";
 import { getColumns } from "./Columns";
 import { DataTable } from "./ui/data-table";
 
-const PRECISION = 3;
 const TOKEN_CONVERSION_RATES = {
   Words: 1.333,
   Characters: 0.4,
   Tokens: 1,
 } as const;
+
+const rowKey = (row: PriceTableFields) => `${row.provider}::${row.model}`;
+const rowLabel = (row: PriceTableFields) => `${row.model} by ${row.provider}`;
 
 export default function PriceTable({
   providers,
@@ -21,7 +22,7 @@ export default function PriceTable({
   globalFilter = "",
 }: PriceTableProps) {
   const { inputUnits, outputUnits, numberOfCalls } = ioUnits;
-  const columns = getColumns(currency);
+  const columns = useMemo(() => getColumns(currency), [currency]);
 
   const tableData: PriceTableFields[] = useMemo(() => {
     if (!providers || providers.length === 0) return [];
@@ -45,9 +46,9 @@ export default function PriceTable({
       return {
         provider: provider.name,
         model: provider.model,
-        inputCost: formatCost(inputCost, PRECISION),
-        outputCost: formatCost(outputCost, PRECISION),
-        totalCost: formatCost(inputCost + outputCost, PRECISION),
+        inputCost,
+        outputCost,
+        totalCost: inputCost + outputCost,
       };
     });
   }, [
@@ -61,6 +62,13 @@ export default function PriceTable({
   ]);
 
   return (
-    <DataTable columns={columns} data={tableData} globalFilter={globalFilter} />
+    <DataTable
+      columns={columns}
+      data={tableData}
+      getRowId={rowKey}
+      getRowLabel={rowLabel}
+      globalFilter={globalFilter}
+      initialSorting={[{ id: "totalCost", desc: false }]}
+    />
   );
 }

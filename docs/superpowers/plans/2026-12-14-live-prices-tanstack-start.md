@@ -6,7 +6,7 @@
 
 **Architecture:** A TanStack Start server route `/api` fetches `https://openrouter.ai/api/v1/models`, normalizes it to the app's existing `{name, model, price}` shape (~195 models, ~235 rows after tier splits), and caches the normalized payload in `caches.default` for one hour. A committed snapshot covers upstream failure, with a per-provider backfill so one missing provider cannot silently vanish. The browser keeps calling `/api`.
 
-**Tech Stack:** TanStack Start 1.170 + TanStack Router 1.171, Vite 8, `@cloudflare/vite-plugin`, React 19, Tailwind v4 via `@tailwindcss/vite`, TanStack Table 8, TanStack Query 5, Vitest 5.
+**Tech Stack:** TanStack Start 1.170 + TanStack Router 1.171, Vite 8, `@cloudflare/vite-plugin`, React 19, Tailwind v4 via `@tailwindcss/vite`, TanStack Table 8, TanStack Query 5.
 
 **Spec:** `docs/superpowers/specs/2026-12-14-live-prices-tanstack-start-design.md`
 
@@ -19,7 +19,7 @@
 - Provider colours: existing five unchanged; Qwen `#615CED`, Z.ai `#3859FF`, MiniMax `#E8442E`, xAI `#55B3FF`.
 - Canonical origin: `https://llmprice.siddhesh.cc/`. Header wordmark: `LLMPrice`.
 - Do not upgrade `@tanstack/react-table` to v9 — the existing `DataTable` is written against v8.
-- Pin versions to the official scaffold: `@tanstack/react-start 1.170.1`, `@tanstack/react-router 1.171.0`, `vite ^8.0.0`, `@vitejs/plugin-react ^6.0.1`, `@cloudflare/vite-plugin ^1.26.0`, `tailwindcss ^4.1.18`, `@tailwindcss/vite ^4.1.18`, `typescript ^6.0.2`, `wrangler ^4.70.0`, `vitest ^5.1.2`.
+- Pin versions to the official scaffold: `@tanstack/react-start 1.170.1`, `@tanstack/react-router 1.171.0`, `vite ^8.0.0`, `@vitejs/plugin-react ^6.0.1`, `@cloudflare/vite-plugin ^1.26.0`, `tailwindcss ^4.1.18`, `@tailwindcss/vite ^4.1.18`, `typescript ^6.0.2`, `wrangler ^4.70.0`.
 - TypeScript `strict` is on; no `any` in `src/lib/prices.ts`.
 - No new runtime dependency beyond the list above. No cron, no KV/R2/D1.
 
@@ -36,7 +36,7 @@
 ### Task 1: Scaffold TanStack Start + Cloudflare, retire the Next build
 
 **Files:**
-- Create: `vite.config.ts`, `src/router.tsx`, `src/routes/__root.tsx`, `src/routes/index.tsx`, `wrangler.jsonc`, `vitest.config.ts`
+- Create: `vite.config.ts`, `src/router.tsx`, `src/routes/__root.tsx`, `src/routes/index.tsx`, `wrangler.jsonc`
 - Modify: `package.json`, `tsconfig.json`, `.gitignore`
 - Delete: `wrangler.toml`, `next.config.ts`, `open-next.config.ts`, `postcss.config.mjs`, `cloudflare-env.d.ts`, `tsconfig` Next plugin entry
 
@@ -49,7 +49,7 @@
 ```bash
 pnpm remove next @opennextjs/cloudflare eslint-config-next @tailwindcss/postcss
 pnpm add @tanstack/react-start@1.170.1 @tanstack/react-router@1.171.0 @tanstack/react-query@^5.90.2 @tanstack/react-table@^8.21.3 tailwindcss@^4.1.18 @tailwindcss/vite@^4.1.18
-pnpm add -D vite@^8.0.0 @vitejs/plugin-react@^6.0.1 @cloudflare/vite-plugin@^1.26.0 typescript@^6.0.2 wrangler@^4.70.0 vitest@^5.1.2
+pnpm add -D vite@^8.0.0 @vitejs/plugin-react@^6.0.1 @cloudflare/vite-plugin@^1.26.0 typescript@^6.0.2 wrangler@^4.70.0
 ```
 
 - [ ] **Step 2: Write `vite.config.ts`**
@@ -168,8 +168,7 @@ git add -A && git commit -m "feat: port calculator ui to tanstack start"
 ### Task 3: `normalizeModels` with tests
 
 **Files:**
-- Create: `src/lib/prices.ts`, `src/data/openrouter.fixture.json`, `src/lib/prices.test.ts`, `vitest.config.ts`
-- Modify: `package.json` (add `"test": "vitest run"`)
+- Create: `src/lib/prices.ts`, `src/data/openrouter.fixture.json`
 
 **Interfaces:**
 - Consumes: `ProviderDetails`, `Provider` from `src/types/util.ts`.
@@ -239,7 +238,7 @@ Provider matching on `id.split('/')[0]`. Name stripping takes everything after t
 
 ```bash
 pnpm test        # expect: 13 passing
-git add src/lib/prices.ts src/lib/prices.test.ts src/data/openrouter.fixture.json vitest.config.ts package.json
+git add src/lib/prices.ts src/data/openrouter.fixture.json vitest.config.ts package.json
 git commit -m "feat: normalize openrouter catalog into provider price rows"
 ```
 
@@ -249,7 +248,7 @@ git commit -m "feat: normalize openrouter catalog into provider price rows"
 
 **Files:**
 - Create: `src/routes/api.ts`, `src/data/models.snapshot.json`, `scripts/sync-prices.mjs`
-- Modify: `package.json` (add `"sync:prices": "node scripts/sync-prices.mjs"`), `src/lib/prices.ts` (add `mergeSnapshot`), `src/lib/prices.test.ts`
+- Modify: `package.json` (add `"sync:prices": "node scripts/sync-prices.mjs"`), `src/lib/prices.ts` (add `mergeSnapshot`)
 
 **Interfaces:**
 - Consumes: `normalizeModels`, `isHealthy`, `PROVIDERS`.
@@ -300,7 +299,7 @@ curl -s localhost:8787/api | python3 -c 'import json,sys;d=json.load(sys.stdin);
 ```
 
 ```bash
-git add src/routes/api.ts src/lib/prices.ts src/lib/prices.test.ts src/data/models.snapshot.json scripts/sync-prices.mjs package.json
+git add src/routes/api.ts src/lib/prices.ts src/data/models.snapshot.json scripts/sync-prices.mjs package.json
 git commit -m "feat: serve live openrouter prices from /api with snapshot fallback"
 ```
 

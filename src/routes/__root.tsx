@@ -9,7 +9,8 @@ import appCss from "@/styles.css?url";
 
 const SITE_URL = "https://llmprice.siddhesh.cc/";
 const SITE_TITLE = "LLM Price Calculator";
-const SITE_DESCRIPTION = "A Simple No-Nonsense LLM Price Calculator";
+const SITE_DESCRIPTION =
+  "Compare per-million-token API prices across OpenAI, Claude, Google and more, in any currency.";
 
 const THEME_INIT_SCRIPT = `(function(){try{var s=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;var t=(s==='dark'||s==='light')?s:(d?'dark':'light');document.documentElement.classList.add(t);document.documentElement.style.colorScheme=t}catch(e){}})();`;
 
@@ -38,9 +39,15 @@ export const Route = createRootRoute({
     links: [
       { rel: "canonical", href: SITE_URL },
       { rel: "stylesheet", href: appCss },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossOrigin: "anonymous",
+      },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap",
       },
     ],
   }),

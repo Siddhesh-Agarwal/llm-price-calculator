@@ -1,20 +1,22 @@
-import HeartIcon from "@/asset/heart.svg";
-
 export default function Footer() {
   return (
-    <footer className="bg-background border-t border-border text-center w-full py-4 mt-4">
-      <h1 className="font-bold">
-        Made by{" "}
-        <a
-          href="https://github.com/Siddhesh-Agarwal"
-          target="_blank"
-          rel="noreferrer"
-          className="hover:underline text-blue-600"
-        >
-          Siddhesh Agarwal
-        </a>{" "}
-        with <img src={HeartIcon} alt="Heart" className="w-4 h-4 inline" />
-      </h1>
+    <footer className="w-full border-t border-border">
+      <div className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-4 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <p className="text-sm text-muted-foreground">
+          Built by{" "}
+          <a
+            href="https://siddhesh.cc"
+            target="_blank"
+            rel="noreferrer"
+            className="font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:decoration-foreground"
+          >
+            Siddhesh Agarwal
+          </a>
+        </p>
+        <p className="text-xs text-muted-foreground">
+          Prices are estimates, not invoices.
+        </p>
+      </div>
     </footer>
   );
 }

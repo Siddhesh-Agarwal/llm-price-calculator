@@ -41,6 +41,7 @@ type NumberInputProps = {
   value: number;
   onChange: (value: number) => void;
   min?: number;
+  suffix?: string;
 };
 
 type SelectFieldProps = {
@@ -53,9 +54,9 @@ type SelectFieldProps = {
 type PriceTableFields = {
   provider: Provider;
   model: string;
-  inputCost: string;
-  outputCost: string;
-  totalCost: string;
+  inputCost: number;
+  outputCost: number;
+  totalCost: number;
 };
 
 export type {

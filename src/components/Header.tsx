@@ -3,20 +3,26 @@ import { Icons } from "@/components/ui/icons";
 
 export default function Header() {
   return (
-    <header className="bg-background border-b border-border w-full py-2 md:py-4 mb-4 flex flex-row items-center justify-between px-4 md:px-6 shadow shadow-accent">
-      <a className="font-bold text-2xl" href="/">
-        LLMPrice
-      </a>
-      <div className="flex flex-row items-center gap-2">
-        <ThemeButton />
-        <a
-          href="https://github.com/Siddhesh-Agarwal/llm-price-calculator"
-          target="_blank"
-          rel="noreferrer"
-          className="hover:bg-accent py-1 px-2 rounded-lg border border-border"
-        >
-          <Icons.github className="w-6 h-6 rounded" aria-label="GitHub" />
+    <header className="sticky top-0 z-40 w-full border-b border-border bg-background/85 backdrop-blur-md">
+      <div className="mx-auto flex h-14 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 md:h-16">
+        <a href="/" className="flex items-center gap-2.5">
+          <span className="size-2 bg-foreground" aria-hidden="true" />
+          <span className="text-lg font-semibold tracking-tight md:text-xl">
+            LLMPrice
+          </span>
         </a>
+        <div className="flex items-center gap-1">
+          <ThemeButton />
+          <a
+            href="https://github.com/Siddhesh-Agarwal/llm-price-calculator"
+            target="_blank"
+            rel="noreferrer"
+            className="flex size-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none"
+            aria-label="View source on GitHub"
+          >
+            <Icons.github className="size-5" aria-hidden="true" />
+          </a>
+        </div>
       </div>
     </header>
   );

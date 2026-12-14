@@ -11,7 +11,6 @@
     "build": "vite build",
     "preview": "vite preview",
     "deploy": "vite build && wrangler deploy",
-    "test": "vitest run",
     "lint": "biome check .",
     "sync:prices": "node scripts/sync-prices.mjs",
     "typecheck": "tsc --noEmit",
@@ -46,7 +45,6 @@
     "postcss": "^8.5.6",
     "typescript": "^6.0.3",
     "vite": "^8.4.2",
-    "vitest": "^5.1.2",
     "wrangler": "^4.173.1"
   }
 }

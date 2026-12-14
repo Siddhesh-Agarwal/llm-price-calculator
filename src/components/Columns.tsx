@@ -1,65 +1,78 @@
-import type { ColumnDef } from "@tanstack/react-table";
-import { ArrowUpDown, SortAsc, SortDesc } from "lucide-react";
+import type { Column, ColumnDef } from "@tanstack/react-table";
+import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react";
+import { formatCurrency } from "@/lib/utils";
 import type { PriceTableFields, Provider } from "@/types/util";
 import { Button } from "./ui/button";
 
-function providerColor(provider: Provider): string {
+const PRECISION = 3;
+
+function providerDot(provider: Provider): string {
   switch (provider) {
     case "OpenAI":
-      return "text-[#080808] dark:text-white";
+      return "bg-[#0f0f0f] dark:bg-white";
     case "Claude":
-      return "text-[#DE7356]";
+      return "bg-[#DE7356]";
     case "Google":
-      return "text-[#4285f4]";
+      return "bg-[#4285f4]";
     case "Moonshot":
-      return "text-[#2D3250] dark:text-[#7C7CE0]";
+      return "bg-[#2D3250] dark:bg-[#7C7CE0]";
     case "Deepseek":
-      return "text-[#003366] dark:text-[#4A709E]";
+      return "bg-[#003366] dark:bg-[#4A709E]";
     case "Qwen":
-      return "text-[#615CED]";
+      return "bg-[#615CED]";
     case "Z.ai":
-      return "text-[#3859FF]";
+      return "bg-[#3859FF]";
     case "MiniMax":
-      return "text-[#E8442E]";
+      return "bg-[#E8442E]";
     case "xAI":
-      return "text-[#55B3FF]";
+      return "bg-[#55B3FF]";
   }
 }
 
+function SortHeader({
+  column,
+  label,
+  align = "left",
+}: {
+  column: Column<PriceTableFields, unknown>;
+  label: string;
+  align?: "left" | "right";
+}) {
+  const sorted = column.getIsSorted();
+
+  return (
+    <div className={align === "right" ? "flex justify-end" : undefined}>
+      <Button
+        variant="ghost"
+        size="sm"
+        onClick={() => column.toggleSorting(sorted === "asc")}
+        className="-mx-2 h-7 gap-1.5 px-2 text-xs font-medium text-muted-foreground hover:bg-transparent hover:text-foreground"
+      >
+        {label}
+        {sorted === false ? (
+          <ArrowUpDown className="size-3 opacity-40" />
+        ) : sorted === "asc" ? (
+          <ArrowUp className="size-3" />
+        ) : (
+          <ArrowDown className="size-3" />
+        )}
+      </Button>
+    </div>
+  );
+}
+
 export function getColumns(currency: string) {
-  const supportedCurrencies = Intl.supportedValuesOf("currency");
-  const isCurrencySupported = supportedCurrencies.includes(currency);
-  const currencyFormat = Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: currency,
-  });
-
-  const formattedCurrencyIfSupported = (value: string) =>
-    isCurrencySupported ? currencyFormat.format(parseFloat(value)) : value;
-
   return [
     {
       accessorKey: "provider",
-      header: ({ column }) => {
-        return (
-          <Button
-            variant={"ghost"}
-            onClick={() => column.toggleSorting(column.getIsSorted() === "asc")}
-          >
-            Provider
-            {column.getIsSorted() === false ? (
-              <ArrowUpDown />
-            ) : column.getIsSorted() === "asc" ? (
-              <SortAsc />
-            ) : (
-              <SortDesc />
-            )}
-          </Button>
-        );
-      },
+      header: ({ column }) => <SortHeader column={column} label="Provider" />,
       cell: (data) => {
         return (
-          <span className={providerColor(data.row.original.provider)}>
+          <span className="inline-flex items-center gap-2 font-medium">
+            <span
+              className={`size-1.5 shrink-0 ${providerDot(data.row.original.provider)}`}
+              aria-hidden="true"
+            />
             {data.row.original.provider}
           </span>
         );
@@ -67,91 +80,49 @@ export function getColumns(currency: string) {
     },
     {
       accessorKey: "model",
-      header: ({ column }) => {
-        return (
-          <Button
-            variant={"ghost"}
-            onClick={() => column.toggleSorting(column.getIsSorted() === "asc")}
-          >
-            Model
-            {column.getIsSorted() === false ? (
-              <ArrowUpDown />
-            ) : column.getIsSorted() === "asc" ? (
-              <SortAsc />
-            ) : (
-              <SortDesc />
-            )}
-          </Button>
-        );
-      },
+      header: ({ column }) => <SortHeader column={column} label="Model" />,
+      cell: (data) => (
+        <span
+          className="inline-block max-w-[9rem] truncate align-middle sm:max-w-[13rem] lg:max-w-[24rem]"
+          title={data.row.original.model}
+        >
+          {data.row.original.model}
+        </span>
+      ),
     },
     {
       accessorKey: "inputCost",
-      header: ({ column }) => {
-        return (
-          <Button
-            variant={"ghost"}
-            onClick={() => column.toggleSorting(column.getIsSorted() === "asc")}
-          >
-            Input Cost
-            {column.getIsSorted() === false ? (
-              <ArrowUpDown />
-            ) : column.getIsSorted() === "asc" ? (
-              <SortAsc />
-            ) : (
-              <SortDesc />
-            )}
-          </Button>
-        );
-      },
+      meta: { className: "hidden sm:table-cell" },
+      header: ({ column }) => (
+        <SortHeader column={column} label="Input" align="right" />
+      ),
       cell: (data) => (
-        <div>{formattedCurrencyIfSupported(data.row.original.inputCost)}</div>
+        <div className="text-right font-mono text-sm tabular-nums text-muted-foreground">
+          {formatCurrency(data.row.original.inputCost, currency, PRECISION)}
+        </div>
       ),
     },
     {
       accessorKey: "outputCost",
-      header: ({ column }) => {
-        return (
-          <Button
-            variant={"ghost"}
-            onClick={() => column.toggleSorting(column.getIsSorted() === "asc")}
-          >
-            Output Cost
-            {column.getIsSorted() === false ? (
-              <ArrowUpDown />
-            ) : column.getIsSorted() === "asc" ? (
-              <SortAsc />
-            ) : (
-              <SortDesc />
-            )}
-          </Button>
-        );
-      },
+      meta: { className: "hidden sm:table-cell" },
+      header: ({ column }) => (
+        <SortHeader column={column} label="Output" align="right" />
+      ),
       cell: (data) => (
-        <div>{formattedCurrencyIfSupported(data.row.original.outputCost)}</div>
+        <div className="text-right font-mono text-sm tabular-nums text-muted-foreground">
+          {formatCurrency(data.row.original.outputCost, currency, PRECISION)}
+        </div>
       ),
     },
     {
       accessorKey: "totalCost",
-      header: ({ column }) => {
-        return (
-          <Button
-            variant={"ghost"}
-            onClick={() => column.toggleSorting(column.getIsSorted() === "asc")}
-          >
-            Total Cost
-            {column.getIsSorted() === false ? (
-              <ArrowUpDown />
-            ) : column.getIsSorted() === "asc" ? (
-              <SortAsc />
-            ) : (
-              <SortDesc />
-            )}
-          </Button>
-        );
-      },
+      header: ({ column }) => (
+        <SortHeader column={column} label="Total" align="right" />
+      ),
       cell: (data) => (
-        <div>{formattedCurrencyIfSupported(data.row.original.totalCost)}</div>
+        <div className="text-right font-mono text-sm font-semibold tabular-nums">
+          {formatCurrency(data.row.original.totalCost, currency, PRECISION)}
+        </div>
       ),
     },
   ] satisfies ColumnDef<PriceTableFields>[];

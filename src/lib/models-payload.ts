@@ -6,12 +6,29 @@ export type PricePayload = {
   partial: string[];
 };
 
+export type PriceResponse = {
+  fetchedAt: string;
+  models: ProviderDetails[];
+  partial?: string[];
+};
+
 export function toPricePayload(
   models: ProviderDetails[],
   fetchedAt: string,
   partial: string[] = [],
 ): PricePayload {
   return { fetchedAt, models, partial };
+}
+
+/**
+ * Public `/api` body. Mirrors the committed snapshot (`fetchedAt` + `models`)
+ * and only adds `partial` when a provider was backfilled from the snapshot.
+ */
+export function toPriceResponse(payload: PricePayload): PriceResponse {
+  const partial = payload.partial ?? [];
+  return partial.length > 0
+    ? { fetchedAt: payload.fetchedAt, models: payload.models, partial }
+    : { fetchedAt: payload.fetchedAt, models: payload.models };
 }
 
 export function fromPricePayload(value: unknown): PricePayload | undefined {

@@ -1,14 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import snapshotData from "@/data/models.snapshot.json";
 import type { PricePayload } from "@/lib/models-payload";
-import { fromPricePayload, toPricePayload } from "@/lib/models-payload";
+import {
+  fromPricePayload,
+  toPricePayload,
+  toPriceResponse,
+} from "@/lib/models-payload";
 import {
   isHealthy,
   mergeSnapshot,
   normalizeModels,
   parseUpstream,
 } from "@/lib/prices";
-import type { ProviderDetails } from "@/types/util";
 
 const UPSTREAM_URL = "https://openrouter.ai/api/v1/models";
 const CACHE_KEY = "https://llm-price.internal/v1/models";
@@ -25,20 +28,19 @@ const JSON_HEADERS: Record<string, string> = {
   "Cache-Control": "public, max-age=300",
 };
 
-function respond(
-  models: ProviderDetails[],
-  source: "upstream" | "snapshot",
-  fetchedAt: string,
-  partial: string[] = [],
-) {
+function respond(payload: PricePayload, source: "upstream" | "snapshot") {
+  const partial = payload.partial ?? [];
   const headers: Record<string, string> = {
     ...JSON_HEADERS,
     "X-Price-Source": source,
-    "X-Prices-Fetched-At": fetchedAt,
+    "X-Prices-Fetched-At": payload.fetchedAt,
   };
   if (partial.length > 0) headers["X-Price-Partial"] = partial.join(",");
 
-  return new Response(JSON.stringify(models), { status: 200, headers });
+  return new Response(JSON.stringify(toPriceResponse(payload)), {
+    status: 200,
+    headers,
+  });
 }
 
 function cacheStorage(): Cache | undefined {
@@ -83,7 +85,7 @@ async function writeCache(payload: PricePayload): Promise<void> {
   }
 }
 
-async function fetchUpstream(): Promise<ProviderDetails[]> {
+async function fetchUpstream(): Promise<PricePayload["models"]> {
   const response = await fetch(UPSTREAM_URL, {
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
     headers: { accept: "application/json" },
@@ -104,12 +106,7 @@ export const Route = createFileRoute("/api")({
       GET: async () => {
         const cached = await readCache();
         if (cached) {
-          return respond(
-            cached.models,
-            "upstream",
-            cached.fetchedAt,
-            cached.partial,
-          );
+          return respond(cached, "upstream");
         }
 
         try {
@@ -127,18 +124,9 @@ export const Route = createFileRoute("/api")({
           );
           await writeCache(payload);
 
-          return respond(
-            payload.models,
-            "upstream",
-            payload.fetchedAt,
-            payload.partial,
-          );
+          return respond(payload, "upstream");
         } catch {
-          return respond(
-            storedSnapshot.models,
-            "snapshot",
-            storedSnapshot.fetchedAt,
-          );
+          return respond(storedSnapshot, "snapshot");
         }
       },
     },
