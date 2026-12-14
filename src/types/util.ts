@@ -1,4 +1,13 @@
-type Provider = "OpenAI" | "Claude" | "Google" | "Moonshot" | "Deepseek";
+type Provider =
+  | "OpenAI"
+  | "Claude"
+  | "Google"
+  | "Moonshot"
+  | "Deepseek"
+  | "Qwen"
+  | "Z.ai"
+  | "MiniMax"
+  | "xAI";
 type Unit = "Tokens" | "Words" | "Characters";
 type Pricing = {
   inputCostInDollarsPerMillionTokens: number;

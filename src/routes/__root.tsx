@@ -3,8 +3,12 @@ import {
   Scripts,
   createRootRoute,
 } from '@tanstack/react-router'
+import { QueryClientProvider } from '@tanstack/react-query'
 import type * as React from 'react'
 
+import Footer from '@/components/Footer'
+import Header from '@/components/Header'
+import { getQueryClient } from '@/lib/query-client'
 import appCss from '@/styles.css?url'
 
 const SITE_URL = 'https://llmprice.siddhesh.cc/'
@@ -38,6 +42,10 @@ export const Route = createRootRoute({
     links: [
       { rel: 'canonical', href: SITE_URL },
       { rel: 'stylesheet', href: appCss },
+      {
+        rel: 'stylesheet',
+        href: 'https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap',
+      },
     ],
   }),
   shellComponent: RootDocument,
@@ -50,8 +58,12 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <HeadContent />
       </head>
-      <body className="antialiased bg-background">
-        {children}
+      <body className="antialiased bg-background" suppressContentEditableWarning>
+        <QueryClientProvider client={getQueryClient()}>
+          <Header />
+          {children}
+          <Footer />
+        </QueryClientProvider>
         <Scripts />
       </body>
     </html>

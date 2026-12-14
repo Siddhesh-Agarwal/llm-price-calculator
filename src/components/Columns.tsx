@@ -15,6 +15,14 @@ function providerColor(provider: Provider): string {
       return "text-[#2D3250] dark:text-[#7C7CE0]";
     case "Deepseek":
       return "text-[#003366] dark:text-[#4A709E]";
+    case "Qwen":
+      return "text-[#615CED]";
+    case "Z.ai":
+      return "text-[#3859FF]";
+    case "MiniMax":
+      return "text-[#E8442E]";
+    case "xAI":
+      return "text-[#55B3FF]";
   }
 }
 
