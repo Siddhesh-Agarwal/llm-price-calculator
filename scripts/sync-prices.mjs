@@ -85,6 +85,7 @@ function normalizeModels(raw) {
       if (seen.has(identity)) continue;
       seen.add(identity);
       rows.push({
+        id: model.id,
         name: providerLabel,
         model: entry.model,
         price: {

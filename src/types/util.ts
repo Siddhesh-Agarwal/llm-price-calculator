@@ -15,6 +15,7 @@ type Pricing = {
 };
 
 type ProviderDetails = {
+  id: string;
   name: Provider;
   model: string;
   price: Pricing;
@@ -52,6 +53,7 @@ type SelectFieldProps = {
 };
 
 type PriceTableFields = {
+  id: string;
   provider: Provider;
   model: string;
   inputCost: number;

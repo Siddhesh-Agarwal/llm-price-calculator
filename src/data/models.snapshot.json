@@ -1,7 +1,8 @@
 {
-  "fetchedAt": "2026-12-14T03:53:23.217Z",
+  "fetchedAt": "2026-12-14T10:07:31.104Z",
   "models": [
     {
+      "id": "openai/gpt-audio",
       "name": "OpenAI",
       "model": "GPT Audio",
       "price": {
@@ -10,6 +11,7 @@
       }
     },
     {
+      "id": "openai/gpt-audio-mini",
       "name": "OpenAI",
       "model": "GPT Audio Mini",
       "price": {
@@ -18,6 +20,7 @@
       }
     },
     {
+      "id": "openai/gpt-chat-latest",
       "name": "OpenAI",
       "model": "GPT Chat Latest",
       "price": {
@@ -26,6 +29,7 @@
       }
     },
     {
+      "id": "openai/gpt-4.1",
       "name": "OpenAI",
       "model": "GPT-4.1",
       "price": {
@@ -34,6 +38,7 @@
       }
     },
     {
+      "id": "openai/gpt-4.1-mini",
       "name": "OpenAI",
       "model": "GPT-4.1 Mini",
       "price": {
@@ -42,6 +47,7 @@
       }
     },
     {
+      "id": "openai/gpt-4.1-nano",
       "name": "OpenAI",
       "model": "GPT-4.1 Nano",
       "price": {
@@ -50,6 +56,7 @@
       }
     },
     {
+      "id": "openai/gpt-4o",
       "name": "OpenAI",
       "model": "GPT-4o",
       "price": {
@@ -58,6 +65,7 @@
       }
     },
     {
+      "id": "openai/gpt-4o-2024-05-13",
       "name": "OpenAI",
       "model": "GPT-4o (2024-05-13)",
       "price": {
@@ -66,6 +74,7 @@
       }
     },
     {
+      "id": "openai/gpt-4o-2024-08-06",
       "name": "OpenAI",
       "model": "GPT-4o (2024-08-06)",
       "price": {
@@ -74,6 +83,7 @@
       }
     },
     {
+      "id": "openai/gpt-4o-2024-11-20",
       "name": "OpenAI",
       "model": "GPT-4o (2024-11-20)",
       "price": {
@@ -82,6 +92,7 @@
       }
     },
     {
+      "id": "openai/gpt-4o-mini",
       "name": "OpenAI",
       "model": "GPT-4o-mini",
       "price": {
@@ -90,6 +101,7 @@
       }
     },
     {
+      "id": "openai/gpt-4o-mini-2024-07-18",
       "name": "OpenAI",
       "model": "GPT-4o-mini (2024-07-18)",
       "price": {
@@ -98,6 +110,7 @@
       }
     },
     {
+      "id": "openai/gpt-5",
       "name": "OpenAI",
       "model": "GPT-5",
       "price": {
@@ -106,6 +119,7 @@
       }
     },
     {
+      "id": "openai/gpt-5-mini",
       "name": "OpenAI",
       "model": "GPT-5 Mini",
       "price": {
@@ -114,6 +128,7 @@
       }
     },
     {
+      "id": "openai/gpt-5-nano",
       "name": "OpenAI",
       "model": "GPT-5 Nano",
       "price": {
@@ -122,6 +137,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.1",
       "name": "OpenAI",
       "model": "GPT-5.1",
       "price": {
@@ -130,6 +146,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.1-codex",
       "name": "OpenAI",
       "model": "GPT-5.1-Codex",
       "price": {
@@ -138,6 +155,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.1-codex-max",
       "name": "OpenAI",
       "model": "GPT-5.1-Codex-Max",
       "price": {
@@ -146,6 +164,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.1-codex-mini",
       "name": "OpenAI",
       "model": "GPT-5.1-Codex-Mini",
       "price": {
@@ -154,6 +173,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.2",
       "name": "OpenAI",
       "model": "GPT-5.2",
       "price": {
@@ -162,6 +182,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.2-chat",
       "name": "OpenAI",
       "model": "GPT-5.2 Chat",
       "price": {
@@ -170,6 +191,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.2-pro",
       "name": "OpenAI",
       "model": "GPT-5.2 Pro",
       "price": {
@@ -178,6 +200,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.2-codex",
       "name": "OpenAI",
       "model": "GPT-5.2-Codex",
       "price": {
@@ -186,6 +209,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.3-codex",
       "name": "OpenAI",
       "model": "GPT-5.3-Codex",
       "price": {
@@ -194,6 +218,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.4",
       "name": "OpenAI",
       "model": "GPT-5.4 (<= 272K)",
       "price": {
@@ -202,6 +227,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.4",
       "name": "OpenAI",
       "model": "GPT-5.4 (> 272K)",
       "price": {
@@ -210,6 +236,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.4-image-2",
       "name": "OpenAI",
       "model": "GPT-5.4 Image 2",
       "price": {
@@ -218,6 +245,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.4-mini",
       "name": "OpenAI",
       "model": "GPT-5.4 Mini",
       "price": {
@@ -226,6 +254,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.4-nano",
       "name": "OpenAI",
       "model": "GPT-5.4 Nano",
       "price": {
@@ -234,6 +263,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.4-pro",
       "name": "OpenAI",
       "model": "GPT-5.4 Pro (<= 272K)",
       "price": {
@@ -242,6 +272,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.4-pro",
       "name": "OpenAI",
       "model": "GPT-5.4 Pro (> 272K)",
       "price": {
@@ -250,6 +281,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.5",
       "name": "OpenAI",
       "model": "GPT-5.5 (<= 272K)",
       "price": {
@@ -258,6 +290,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.5",
       "name": "OpenAI",
       "model": "GPT-5.5 (> 272K)",
       "price": {
@@ -266,6 +299,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.5-pro",
       "name": "OpenAI",
       "model": "GPT-5.5 Pro (<= 272K)",
       "price": {
@@ -274,6 +308,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.5-pro",
       "name": "OpenAI",
       "model": "GPT-5.5 Pro (> 272K)",
       "price": {
@@ -282,6 +317,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-cyber",
       "name": "OpenAI",
       "model": "GPT-5.6 Cyber (<= 272K)",
       "price": {
@@ -290,6 +326,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-cyber",
       "name": "OpenAI",
       "model": "GPT-5.6 Cyber (> 272K)",
       "price": {
@@ -298,6 +335,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-luna",
       "name": "OpenAI",
       "model": "GPT-5.6 Luna (<= 272K)",
       "price": {
@@ -306,6 +344,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-luna",
       "name": "OpenAI",
       "model": "GPT-5.6 Luna (> 272K)",
       "price": {
@@ -314,6 +353,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-luna-pro",
       "name": "OpenAI",
       "model": "GPT-5.6 Luna Pro (<= 272K)",
       "price": {
@@ -322,6 +362,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-luna-pro",
       "name": "OpenAI",
       "model": "GPT-5.6 Luna Pro (> 272K)",
       "price": {
@@ -330,6 +371,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-sol",
       "name": "OpenAI",
       "model": "GPT-5.6 Sol (<= 272K)",
       "price": {
@@ -338,6 +380,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-sol",
       "name": "OpenAI",
       "model": "GPT-5.6 Sol (> 272K)",
       "price": {
@@ -346,6 +389,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-sol-pro",
       "name": "OpenAI",
       "model": "GPT-5.6 Sol Pro (<= 272K)",
       "price": {
@@ -354,6 +398,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-sol-pro",
       "name": "OpenAI",
       "model": "GPT-5.6 Sol Pro (> 272K)",
       "price": {
@@ -362,6 +407,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-terra",
       "name": "OpenAI",
       "model": "GPT-5.6 Terra (<= 272K)",
       "price": {
@@ -370,6 +416,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-terra",
       "name": "OpenAI",
       "model": "GPT-5.6 Terra (> 272K)",
       "price": {
@@ -378,6 +425,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-terra-pro",
       "name": "OpenAI",
       "model": "GPT-5.6 Terra Pro (<= 272K)",
       "price": {
@@ -386,6 +434,7 @@
       }
     },
     {
+      "id": "openai/gpt-5.6-terra-pro",
       "name": "OpenAI",
       "model": "GPT-5.6 Terra Pro (> 272K)",
       "price": {
@@ -394,6 +443,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-astra",
       "name": "OpenAI",
       "model": "GPT-6 Astra (<= 272K)",
       "price": {
@@ -402,6 +452,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-astra",
       "name": "OpenAI",
       "model": "GPT-6 Astra (> 272K)",
       "price": {
@@ -410,6 +461,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-astra-pro",
       "name": "OpenAI",
       "model": "GPT-6 Astra Pro (<= 272K)",
       "price": {
@@ -418,6 +470,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-astra-pro",
       "name": "OpenAI",
       "model": "GPT-6 Astra Pro (> 272K)",
       "price": {
@@ -426,6 +479,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-luna",
       "name": "OpenAI",
       "model": "GPT-6 Luna (<= 272K)",
       "price": {
@@ -434,6 +488,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-luna",
       "name": "OpenAI",
       "model": "GPT-6 Luna (> 272K)",
       "price": {
@@ -442,6 +497,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-luna-pro",
       "name": "OpenAI",
       "model": "GPT-6 Luna Pro (<= 272K)",
       "price": {
@@ -450,6 +506,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-luna-pro",
       "name": "OpenAI",
       "model": "GPT-6 Luna Pro (> 272K)",
       "price": {
@@ -458,6 +515,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-sol",
       "name": "OpenAI",
       "model": "GPT-6 Sol (<= 272K)",
       "price": {
@@ -466,6 +524,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-sol",
       "name": "OpenAI",
       "model": "GPT-6 Sol (> 272K)",
       "price": {
@@ -474,6 +533,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-sol-pro",
       "name": "OpenAI",
       "model": "GPT-6 Sol Pro (<= 272K)",
       "price": {
@@ -482,6 +542,7 @@
       }
     },
     {
+      "id": "openai/gpt-6-sol-pro",
       "name": "OpenAI",
       "model": "GPT-6 Sol Pro (> 272K)",
       "price": {
@@ -490,6 +551,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-sol",
       "name": "OpenAI",
       "model": "GPT-6.1 Sol (<= 272K)",
       "price": {
@@ -498,6 +560,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-sol",
       "name": "OpenAI",
       "model": "GPT-6.1 Sol (> 272K)",
       "price": {
@@ -506,6 +569,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-sol-pro",
       "name": "OpenAI",
       "model": "GPT-6.1 Sol Pro (<= 272K)",
       "price": {
@@ -514,6 +578,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-sol-pro",
       "name": "OpenAI",
       "model": "GPT-6.1 Sol Pro (> 272K)",
       "price": {
@@ -522,6 +587,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-terra",
       "name": "OpenAI",
       "model": "GPT-6.1 Terra (<= 272K)",
       "price": {
@@ -530,6 +596,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-terra",
       "name": "OpenAI",
       "model": "GPT-6.1 Terra (> 272K)",
       "price": {
@@ -538,6 +605,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-terra-pro",
       "name": "OpenAI",
       "model": "GPT-6.1 Terra Pro (<= 272K)",
       "price": {
@@ -546,6 +614,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.1-terra-pro",
       "name": "OpenAI",
       "model": "GPT-6.1 Terra Pro (> 272K)",
       "price": {
@@ -554,6 +623,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-astra",
       "name": "OpenAI",
       "model": "GPT-6.2 Astra (<= 272K)",
       "price": {
@@ -562,6 +632,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-astra",
       "name": "OpenAI",
       "model": "GPT-6.2 Astra (> 272K)",
       "price": {
@@ -570,6 +641,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-astra-pro",
       "name": "OpenAI",
       "model": "GPT-6.2 Astra Pro (<= 272K)",
       "price": {
@@ -578,6 +650,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-astra-pro",
       "name": "OpenAI",
       "model": "GPT-6.2 Astra Pro (> 272K)",
       "price": {
@@ -586,6 +659,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-sol",
       "name": "OpenAI",
       "model": "GPT-6.2 Sol (<= 272K)",
       "price": {
@@ -594,6 +668,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-sol",
       "name": "OpenAI",
       "model": "GPT-6.2 Sol (> 272K)",
       "price": {
@@ -602,6 +677,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-sol-pro",
       "name": "OpenAI",
       "model": "GPT-6.2 Sol Pro (<= 272K)",
       "price": {
@@ -610,6 +686,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.2-sol-pro",
       "name": "OpenAI",
       "model": "GPT-6.2 Sol Pro (> 272K)",
       "price": {
@@ -618,6 +695,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.3-astra",
       "name": "OpenAI",
       "model": "GPT-6.3 Astra (<= 272K)",
       "price": {
@@ -626,6 +704,7 @@
       }
     },
     {
+      "id": "openai/gpt-6.3-astra",
       "name": "OpenAI",
       "model": "GPT-6.3 Astra (> 272K)",
       "price": {
@@ -634,6 +713,7 @@
       }
     },
     {
+      "id": "openai/gpt-oss-120b",
       "name": "OpenAI",
       "model": "gpt-oss-120b",
       "price": {
@@ -642,6 +722,7 @@
       }
     },
     {
+      "id": "openai/gpt-oss-20b",
       "name": "OpenAI",
       "model": "gpt-oss-20b",
       "price": {
@@ -650,6 +731,7 @@
       }
     },
     {
+      "id": "openai/gpt-oss-safeguard-20b",
       "name": "OpenAI",
       "model": "gpt-oss-safeguard-20b",
       "price": {
@@ -658,6 +740,7 @@
       }
     },
     {
+      "id": "anthropic/claude-fable-5",
       "name": "Claude",
       "model": "Claude Fable 5",
       "price": {
@@ -666,6 +749,7 @@
       }
     },
     {
+      "id": "anthropic/claude-fable-5.1",
       "name": "Claude",
       "model": "Claude Fable 5.1",
       "price": {
@@ -674,6 +758,7 @@
       }
     },
     {
+      "id": "anthropic/claude-fable-5.2",
       "name": "Claude",
       "model": "Claude Fable 5.2",
       "price": {
@@ -682,6 +767,7 @@
       }
     },
     {
+      "id": "anthropic/claude-haiku-4.5",
       "name": "Claude",
       "model": "Claude Haiku 4.5",
       "price": {
@@ -690,6 +776,7 @@
       }
     },
     {
+      "id": "anthropic/claude-haiku-5.5",
       "name": "Claude",
       "model": "Claude Haiku 5.5 (<= 100K)",
       "price": {
@@ -698,6 +785,7 @@
       }
     },
     {
+      "id": "anthropic/claude-haiku-5.5",
       "name": "Claude",
       "model": "Claude Haiku 5.5 (> 100K)",
       "price": {
@@ -706,6 +794,7 @@
       }
     },
     {
+      "id": "anthropic/claude-mythos-5",
       "name": "Claude",
       "model": "Claude Mythos 5",
       "price": {
@@ -714,6 +803,7 @@
       }
     },
     {
+      "id": "anthropic/claude-mythos-5.1",
       "name": "Claude",
       "model": "Claude Mythos 5.1",
       "price": {
@@ -722,6 +812,7 @@
       }
     },
     {
+      "id": "anthropic/claude-mythos-5.2",
       "name": "Claude",
       "model": "Claude Mythos 5.2",
       "price": {
@@ -730,6 +821,7 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-4.1",
       "name": "Claude",
       "model": "Claude Opus 4.1",
       "price": {
@@ -738,6 +830,7 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-4.5",
       "name": "Claude",
       "model": "Claude Opus 4.5",
       "price": {
@@ -746,6 +839,7 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-4.6",
       "name": "Claude",
       "model": "Claude Opus 4.6",
       "price": {
@@ -754,6 +848,7 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-4.7",
       "name": "Claude",
       "model": "Claude Opus 4.7",
       "price": {
@@ -762,6 +857,7 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-4.8",
       "name": "Claude",
       "model": "Claude Opus 4.8",
       "price": {
@@ -770,6 +866,7 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-5",
       "name": "Claude",
       "model": "Claude Opus 5",
       "price": {
@@ -778,6 +875,7 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-5.5",
       "name": "Claude",
       "model": "Claude Opus 5.5",
       "price": {
@@ -786,6 +884,7 @@
       }
     },
     {
+      "id": "anthropic/claude-sonnet-4.5",
       "name": "Claude",
       "model": "Claude Sonnet 4.5",
       "price": {
@@ -794,6 +893,7 @@
       }
     },
     {
+      "id": "anthropic/claude-sonnet-4.6",
       "name": "Claude",
       "model": "Claude Sonnet 4.6",
       "price": {
@@ -802,6 +902,7 @@
       }
     },
     {
+      "id": "anthropic/claude-sonnet-5",
       "name": "Claude",
       "model": "Claude Sonnet 5",
       "price": {
@@ -810,6 +911,7 @@
       }
     },
     {
+      "id": "anthropic/claude-sonnet-5.5",
       "name": "Claude",
       "model": "Claude Sonnet 5.5",
       "price": {
@@ -818,6 +920,7 @@
       }
     },
     {
+      "id": "google/gemini-2.5-flash-lite",
       "name": "Google",
       "model": "Gemini 2.5 Flash Lite",
       "price": {
@@ -826,6 +929,7 @@
       }
     },
     {
+      "id": "google/gemini-2.5-pro-preview",
       "name": "Google",
       "model": "Gemini 2.5 Pro Preview 06-05 (<= 200K)",
       "price": {
@@ -834,6 +938,7 @@
       }
     },
     {
+      "id": "google/gemini-2.5-pro-preview",
       "name": "Google",
       "model": "Gemini 2.5 Pro Preview 06-05 (> 200K)",
       "price": {
@@ -842,6 +947,7 @@
       }
     },
     {
+      "id": "google/gemini-3-flash-preview",
       "name": "Google",
       "model": "Gemini 3 Flash Preview",
       "price": {
@@ -850,6 +956,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-flash-lite",
       "name": "Google",
       "model": "Gemini 3.1 Flash Lite",
       "price": {
@@ -858,6 +965,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-flash-lite-preview",
       "name": "Google",
       "model": "Gemini 3.1 Flash Lite Preview",
       "price": {
@@ -866,6 +974,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-pro-preview",
       "name": "Google",
       "model": "Gemini 3.1 Pro Preview (<= 200K)",
       "price": {
@@ -874,6 +983,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-pro-preview",
       "name": "Google",
       "model": "Gemini 3.1 Pro Preview (> 200K)",
       "price": {
@@ -882,6 +992,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-pro-preview-customtools",
       "name": "Google",
       "model": "Gemini 3.1 Pro Preview Custom Tools (<= 200K)",
       "price": {
@@ -890,6 +1001,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-pro-preview-customtools",
       "name": "Google",
       "model": "Gemini 3.1 Pro Preview Custom Tools (> 200K)",
       "price": {
@@ -898,6 +1010,7 @@
       }
     },
     {
+      "id": "google/gemini-3.5-flash",
       "name": "Google",
       "model": "Gemini 3.5 Flash",
       "price": {
@@ -906,6 +1019,7 @@
       }
     },
     {
+      "id": "google/gemini-3.5-flash-lite",
       "name": "Google",
       "model": "Gemini 3.5 Flash Lite",
       "price": {
@@ -914,6 +1028,7 @@
       }
     },
     {
+      "id": "google/gemini-3.6-flash",
       "name": "Google",
       "model": "Gemini 3.6 Flash",
       "price": {
@@ -922,6 +1037,7 @@
       }
     },
     {
+      "id": "google/gemini-3.7-flash",
       "name": "Google",
       "model": "Gemini 3.7 Flash",
       "price": {
@@ -930,6 +1046,7 @@
       }
     },
     {
+      "id": "google/gemini-3.8-flash",
       "name": "Google",
       "model": "Gemini 3.8 Flash",
       "price": {
@@ -938,6 +1055,7 @@
       }
     },
     {
+      "id": "google/gemini-4-argon",
       "name": "Google",
       "model": "Gemini 4 Argon",
       "price": {
@@ -946,6 +1064,7 @@
       }
     },
     {
+      "id": "google/gemini-4-carbon",
       "name": "Google",
       "model": "Gemini 4 Carbon",
       "price": {
@@ -954,6 +1073,7 @@
       }
     },
     {
+      "id": "google/gemini-4-hydrogen",
       "name": "Google",
       "model": "Gemini 4 Hydrogen",
       "price": {
@@ -962,6 +1082,7 @@
       }
     },
     {
+      "id": "google/gemini-4-neon",
       "name": "Google",
       "model": "Gemini 4 Neon",
       "price": {
@@ -970,6 +1091,7 @@
       }
     },
     {
+      "id": "google/gemini-omni-1.1-flash",
       "name": "Google",
       "model": "Gemini Omni 1.1 Flash",
       "price": {
@@ -978,6 +1100,7 @@
       }
     },
     {
+      "id": "google/gemini-omni-1.2-flash",
       "name": "Google",
       "model": "Gemini Omni 1.2 Flash",
       "price": {
@@ -986,6 +1109,7 @@
       }
     },
     {
+      "id": "google/gemma-2-27b-it",
       "name": "Google",
       "model": "Gemma 2 27B",
       "price": {
@@ -994,6 +1118,7 @@
       }
     },
     {
+      "id": "google/gemma-3-12b-it",
       "name": "Google",
       "model": "Gemma 3 12B",
       "price": {
@@ -1002,6 +1127,7 @@
       }
     },
     {
+      "id": "google/gemma-3-27b-it",
       "name": "Google",
       "model": "Gemma 3 27B",
       "price": {
@@ -1010,6 +1136,7 @@
       }
     },
     {
+      "id": "google/gemma-3-4b-it",
       "name": "Google",
       "model": "Gemma 3 4B",
       "price": {
@@ -1018,14 +1145,16 @@
       }
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
       "name": "Google",
       "model": "Gemma 4 26B A4B",
       "price": {
-        "inputCostInDollarsPerMillionTokens": 0.0675,
-        "outputCostInDollarsPerMillionTokens": 0.2025
+        "inputCostInDollarsPerMillionTokens": 0.09,
+        "outputCostInDollarsPerMillionTokens": 0.27
       }
     },
     {
+      "id": "google/gemma-4-31b-it",
       "name": "Google",
       "model": "Gemma 4 31B",
       "price": {
@@ -1034,6 +1163,7 @@
       }
     },
     {
+      "id": "google/gemini-2.5-flash-image",
       "name": "Google",
       "model": "Nano Banana (Gemini 2.5 Flash Image)",
       "price": {
@@ -1042,6 +1172,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-flash-image-preview",
       "name": "Google",
       "model": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
       "price": {
@@ -1050,6 +1181,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-flash-image",
       "name": "Google",
       "model": "Nano Banana 2 (Gemini 3.1 Flash Image)",
       "price": {
@@ -1058,6 +1190,7 @@
       }
     },
     {
+      "id": "google/gemini-3.1-flash-lite-image",
       "name": "Google",
       "model": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
       "price": {
@@ -1066,6 +1199,7 @@
       }
     },
     {
+      "id": "google/gemini-nano-banana-2.1",
       "name": "Google",
       "model": "Nano Banana 2.1",
       "price": {
@@ -1074,6 +1208,7 @@
       }
     },
     {
+      "id": "google/gemini-nano-banana-3",
       "name": "Google",
       "model": "Nano Banana 3",
       "price": {
@@ -1082,6 +1217,7 @@
       }
     },
     {
+      "id": "google/gemini-3-pro-image-preview",
       "name": "Google",
       "model": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
       "price": {
@@ -1090,6 +1226,7 @@
       }
     },
     {
+      "id": "google/gemini-3-pro-image",
       "name": "Google",
       "model": "Nano Banana Pro (Gemini 3 Pro Image)",
       "price": {
@@ -1098,6 +1235,7 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k2.5",
       "name": "Moonshot",
       "model": "Kimi K2.5",
       "price": {
@@ -1106,6 +1244,7 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k2.6",
       "name": "Moonshot",
       "model": "Kimi K2.6",
       "price": {
@@ -1114,6 +1253,7 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k2.7-code",
       "name": "Moonshot",
       "model": "Kimi K2.7 Code",
       "price": {
@@ -1122,6 +1262,7 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k3",
       "name": "Moonshot",
       "model": "Kimi K3",
       "price": {
@@ -1130,14 +1271,16 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro",
       "name": "Moonshot",
       "model": "Kimi K3.1 Pro",
       "price": {
-        "inputCostInDollarsPerMillionTokens": 0.23,
+        "inputCostInDollarsPerMillionTokens": 0.21,
         "outputCostInDollarsPerMillionTokens": 8.1
       }
     },
     {
+      "id": "deepseek/deepseek-chat",
       "name": "Deepseek",
       "model": "DeepSeek V3",
       "price": {
@@ -1146,6 +1289,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-chat-v3-0324",
       "name": "Deepseek",
       "model": "DeepSeek V3 0324",
       "price": {
@@ -1154,6 +1298,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-chat-v3.1",
       "name": "Deepseek",
       "model": "DeepSeek V3.1",
       "price": {
@@ -1162,6 +1307,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v3.1-terminus",
       "name": "Deepseek",
       "model": "DeepSeek V3.1 Terminus",
       "price": {
@@ -1170,6 +1316,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v3.2",
       "name": "Deepseek",
       "model": "DeepSeek V3.2",
       "price": {
@@ -1178,6 +1325,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v3.2-exp",
       "name": "Deepseek",
       "model": "DeepSeek V3.2 Exp",
       "price": {
@@ -1186,6 +1334,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v4-flash",
       "name": "Deepseek",
       "model": "DeepSeek V4 Flash 0423",
       "price": {
@@ -1194,6 +1343,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v4-flash-0731",
       "name": "Deepseek",
       "model": "DeepSeek V4 Flash 0731",
       "price": {
@@ -1202,6 +1352,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v4-flash-vision-exp",
       "name": "Deepseek",
       "model": "DeepSeek V4 Flash Vision Exp",
       "price": {
@@ -1210,14 +1361,16 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
       "name": "Deepseek",
       "model": "DeepSeek V4 Pro 0423",
       "price": {
-        "inputCostInDollarsPerMillionTokens": 0.89,
-        "outputCostInDollarsPerMillionTokens": 1.5069
+        "inputCostInDollarsPerMillionTokens": 0.8553,
+        "outputCostInDollarsPerMillionTokens": 1.5228
       }
     },
     {
+      "id": "deepseek/deepseek-v4-pro-0813",
       "name": "Deepseek",
       "model": "DeepSeek V4 Pro 0813",
       "price": {
@@ -1226,6 +1379,7 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash",
       "name": "Deepseek",
       "model": "DeepSeek V4.1 Flash",
       "price": {
@@ -1234,14 +1388,16 @@
       }
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "Deepseek",
       "model": "DeepSeek V4.1 Flash 1017",
       "price": {
-        "inputCostInDollarsPerMillionTokens": 0.3,
-        "outputCostInDollarsPerMillionTokens": 1.2
+        "inputCostInDollarsPerMillionTokens": 0.15,
+        "outputCostInDollarsPerMillionTokens": 0.6
       }
     },
     {
+      "id": "deepseek/deepseek-r1-0528",
       "name": "Deepseek",
       "model": "R1 0528",
       "price": {
@@ -1250,6 +1406,7 @@
       }
     },
     {
+      "id": "qwen/qwen-plus",
       "name": "Qwen",
       "model": "Qwen-Plus (<= 256K)",
       "price": {
@@ -1258,6 +1415,7 @@
       }
     },
     {
+      "id": "qwen/qwen-plus",
       "name": "Qwen",
       "model": "Qwen-Plus (> 256K)",
       "price": {
@@ -1266,6 +1424,7 @@
       }
     },
     {
+      "id": "qwen/qwen-2.5-72b-instruct",
       "name": "Qwen",
       "model": "Qwen2.5 72B Instruct",
       "price": {
@@ -1274,6 +1433,7 @@
       }
     },
     {
+      "id": "qwen/qwen-2.5-coder-32b-instruct",
       "name": "Qwen",
       "model": "Qwen2.5 Coder 32B Instruct",
       "price": {
@@ -1282,6 +1442,7 @@
       }
     },
     {
+      "id": "qwen/qwen2.5-vl-72b-instruct",
       "name": "Qwen",
       "model": "Qwen2.5 VL 72B Instruct",
       "price": {
@@ -1290,6 +1451,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-14b",
       "name": "Qwen",
       "model": "Qwen3 14B",
       "price": {
@@ -1298,6 +1460,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen",
       "model": "Qwen3 235B A22B Instruct 2507",
       "price": {
@@ -1306,6 +1469,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-30b-a3b",
       "name": "Qwen",
       "model": "Qwen3 30B A3B",
       "price": {
@@ -1314,6 +1478,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
       "name": "Qwen",
       "model": "Qwen3 30B A3B Instruct 2507",
       "price": {
@@ -1322,6 +1487,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-32b",
       "name": "Qwen",
       "model": "Qwen3 32B",
       "price": {
@@ -1330,6 +1496,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen",
       "model": "Qwen3 Coder 30B A3B Instruct",
       "price": {
@@ -1338,6 +1505,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-coder",
       "name": "Qwen",
       "model": "Qwen3 Coder 480B A35B",
       "price": {
@@ -1346,6 +1514,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-coder-flash",
       "name": "Qwen",
       "model": "Qwen3 Coder Flash (<= 32K)",
       "price": {
@@ -1354,6 +1523,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-coder-flash",
       "name": "Qwen",
       "model": "Qwen3 Coder Flash (> 128K)",
       "price": {
@@ -1362,6 +1532,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-coder-flash",
       "name": "Qwen",
       "model": "Qwen3 Coder Flash (> 32K)",
       "price": {
@@ -1370,6 +1541,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-coder-next",
       "name": "Qwen",
       "model": "Qwen3 Coder Next",
       "price": {
@@ -1378,6 +1550,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen",
       "model": "Qwen3 Next 80B A3B Instruct",
       "price": {
@@ -1386,6 +1559,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "name": "Qwen",
       "model": "Qwen3 VL 235B A22B Instruct",
       "price": {
@@ -1394,6 +1568,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct",
       "name": "Qwen",
       "model": "Qwen3 VL 30B A3B Instruct",
       "price": {
@@ -1402,6 +1577,7 @@
       }
     },
     {
+      "id": "qwen/qwen3-vl-8b-instruct",
       "name": "Qwen",
       "model": "Qwen3 VL 8B Instruct",
       "price": {
@@ -1410,6 +1586,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-397b-a17b",
       "name": "Qwen",
       "model": "Qwen3.5 397B A17B",
       "price": {
@@ -1418,6 +1595,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-plus-02-15",
       "name": "Qwen",
       "model": "Qwen3.5 Plus 2026-02-15 (<= 256K)",
       "price": {
@@ -1426,6 +1604,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-plus-02-15",
       "name": "Qwen",
       "model": "Qwen3.5 Plus 2026-02-15 (> 256K)",
       "price": {
@@ -1434,6 +1613,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-plus-20260420",
       "name": "Qwen",
       "model": "Qwen3.5 Plus 2026-04-20 (<= 256K)",
       "price": {
@@ -1442,6 +1622,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-plus-20260420",
       "name": "Qwen",
       "model": "Qwen3.5 Plus 2026-04-20 (> 256K)",
       "price": {
@@ -1450,6 +1631,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-122b-a10b",
       "name": "Qwen",
       "model": "Qwen3.5-122B-A10B",
       "price": {
@@ -1458,6 +1640,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-27b",
       "name": "Qwen",
       "model": "Qwen3.5-27B",
       "price": {
@@ -1466,6 +1649,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen",
       "model": "Qwen3.5-35B-A3B",
       "price": {
@@ -1474,6 +1658,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-9b",
       "name": "Qwen",
       "model": "Qwen3.5-9B",
       "price": {
@@ -1482,6 +1667,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen",
       "model": "Qwen3.5-Flash",
       "price": {
@@ -1490,6 +1676,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.6-27b",
       "name": "Qwen",
       "model": "Qwen3.6 27B",
       "price": {
@@ -1498,14 +1685,16 @@
       }
     },
     {
+      "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen",
       "model": "Qwen3.6 35B A3B",
       "price": {
-        "inputCostInDollarsPerMillionTokens": 0.117,
-        "outputCostInDollarsPerMillionTokens": 0.878
+        "inputCostInDollarsPerMillionTokens": 0.12,
+        "outputCostInDollarsPerMillionTokens": 0.9
       }
     },
     {
+      "id": "qwen/qwen3.6-flash",
       "name": "Qwen",
       "model": "Qwen3.6 Flash (<= 256K)",
       "price": {
@@ -1514,6 +1703,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.6-flash",
       "name": "Qwen",
       "model": "Qwen3.6 Flash (> 256K)",
       "price": {
@@ -1522,6 +1712,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.6-plus",
       "name": "Qwen",
       "model": "Qwen3.6 Plus (<= 256K)",
       "price": {
@@ -1530,6 +1721,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.6-plus",
       "name": "Qwen",
       "model": "Qwen3.6 Plus (> 256K)",
       "price": {
@@ -1538,6 +1730,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.7-flash",
       "name": "Qwen",
       "model": "Qwen3.7 Flash (<= 32K)",
       "price": {
@@ -1546,6 +1739,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.7-flash",
       "name": "Qwen",
       "model": "Qwen3.7 Flash (> 256K)",
       "price": {
@@ -1554,6 +1748,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.7-flash",
       "name": "Qwen",
       "model": "Qwen3.7 Flash (> 32K)",
       "price": {
@@ -1562,6 +1757,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.7-max",
       "name": "Qwen",
       "model": "Qwen3.7 Max",
       "price": {
@@ -1570,22 +1766,25 @@
       }
     },
     {
+      "id": "qwen/qwen3.7-plus",
       "name": "Qwen",
       "model": "Qwen3.7 Plus (<= 256K)",
       "price": {
-        "inputCostInDollarsPerMillionTokens": 0.2208,
-        "outputCostInDollarsPerMillionTokens": 0.8808
+        "inputCostInDollarsPerMillionTokens": 0.32,
+        "outputCostInDollarsPerMillionTokens": 1.28
       }
     },
     {
+      "id": "qwen/qwen3.7-plus",
       "name": "Qwen",
       "model": "Qwen3.7 Plus (> 256K)",
       "price": {
-        "inputCostInDollarsPerMillionTokens": 0.6608,
-        "outputCostInDollarsPerMillionTokens": 2.6408
+        "inputCostInDollarsPerMillionTokens": 0.96,
+        "outputCostInDollarsPerMillionTokens": 3.84
       }
     },
     {
+      "id": "qwen/qwen3.8-2.4t-a95b",
       "name": "Qwen",
       "model": "Qwen3.8 2.4T A95B",
       "price": {
@@ -1594,6 +1793,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.8-27b",
       "name": "Qwen",
       "model": "Qwen3.8 27B",
       "price": {
@@ -1602,6 +1802,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.8-flash",
       "name": "Qwen",
       "model": "Qwen3.8 Flash",
       "price": {
@@ -1610,6 +1811,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.8-max-0902",
       "name": "Qwen",
       "model": "Qwen3.8 Max (0902)",
       "price": {
@@ -1618,6 +1820,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.8-max-prime",
       "name": "Qwen",
       "model": "Qwen3.8 Max Prime",
       "price": {
@@ -1626,6 +1829,7 @@
       }
     },
     {
+      "id": "qwen/qwen3.8-omni-flash",
       "name": "Qwen",
       "model": "Qwen3.8 Omni Flash",
       "price": {
@@ -1634,6 +1838,7 @@
       }
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen",
       "model": "Qwen4 35B A3B",
       "price": {
@@ -1642,6 +1847,7 @@
       }
     },
     {
+      "id": "qwen/qwen4-max",
       "name": "Qwen",
       "model": "Qwen4 Max",
       "price": {
@@ -1650,6 +1856,7 @@
       }
     },
     {
+      "id": "z-ai/glm-4.5",
       "name": "Z.ai",
       "model": "GLM 4.5",
       "price": {
@@ -1658,6 +1865,7 @@
       }
     },
     {
+      "id": "z-ai/glm-4.5-air",
       "name": "Z.ai",
       "model": "GLM 4.5 Air",
       "price": {
@@ -1666,6 +1874,7 @@
       }
     },
     {
+      "id": "z-ai/glm-4.5v",
       "name": "Z.ai",
       "model": "GLM 4.5V",
       "price": {
@@ -1674,6 +1883,7 @@
       }
     },
     {
+      "id": "z-ai/glm-4.6",
       "name": "Z.ai",
       "model": "GLM 4.6",
       "price": {
@@ -1682,6 +1892,7 @@
       }
     },
     {
+      "id": "z-ai/glm-4.6v",
       "name": "Z.ai",
       "model": "GLM 4.6V",
       "price": {
@@ -1690,6 +1901,7 @@
       }
     },
     {
+      "id": "z-ai/glm-4.7",
       "name": "Z.ai",
       "model": "GLM 4.7",
       "price": {
@@ -1698,6 +1910,7 @@
       }
     },
     {
+      "id": "z-ai/glm-4.7-flash",
       "name": "Z.ai",
       "model": "GLM 4.7 Flash",
       "price": {
@@ -1706,6 +1919,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5",
       "name": "Z.ai",
       "model": "GLM 5",
       "price": {
@@ -1714,6 +1928,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5-turbo",
       "name": "Z.ai",
       "model": "GLM 5 Turbo",
       "price": {
@@ -1722,6 +1937,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.1",
       "name": "Z.ai",
       "model": "GLM 5.1",
       "price": {
@@ -1730,6 +1946,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.2",
       "name": "Z.ai",
       "model": "GLM 5.2",
       "price": {
@@ -1738,6 +1955,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.3",
       "name": "Z.ai",
       "model": "GLM 5.3",
       "price": {
@@ -1746,6 +1964,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.3-flash",
       "name": "Z.ai",
       "model": "GLM 5.3 Flash",
       "price": {
@@ -1754,6 +1973,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.3-flashx",
       "name": "Z.ai",
       "model": "GLM 5.3 FlashX",
       "price": {
@@ -1762,6 +1982,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.3-flashx-legal",
       "name": "Z.ai",
       "model": "GLM 5.3 FlashX Legal",
       "price": {
@@ -1770,6 +1991,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.3-prime",
       "name": "Z.ai",
       "model": "GLM 5.3 Prime",
       "price": {
@@ -1778,6 +2000,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5.4",
       "name": "Z.ai",
       "model": "GLM 5.4",
       "price": {
@@ -1786,6 +2009,7 @@
       }
     },
     {
+      "id": "z-ai/glm-5v-turbo",
       "name": "Z.ai",
       "model": "GLM 5V Turbo",
       "price": {
@@ -1794,6 +2018,7 @@
       }
     },
     {
+      "id": "minimax/minimax-m2.5",
       "name": "MiniMax",
       "model": "MiniMax M2.5",
       "price": {
@@ -1802,6 +2027,7 @@
       }
     },
     {
+      "id": "minimax/minimax-m2.7",
       "name": "MiniMax",
       "model": "MiniMax M2.7",
       "price": {
@@ -1810,6 +2036,7 @@
       }
     },
     {
+      "id": "minimax/minimax-m3",
       "name": "MiniMax",
       "model": "MiniMax M3",
       "price": {
@@ -1818,6 +2045,7 @@
       }
     },
     {
+      "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax",
       "model": "MiniMax M3.1 Flash",
       "price": {
@@ -1826,6 +2054,7 @@
       }
     },
     {
+      "id": "minimax/minimax-m4",
       "name": "MiniMax",
       "model": "MiniMax M4",
       "price": {
@@ -1834,6 +2063,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.20",
       "name": "xAI",
       "model": "Grok 4.20 (<= 200K)",
       "price": {
@@ -1842,6 +2072,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.20",
       "name": "xAI",
       "model": "Grok 4.20 (> 200K)",
       "price": {
@@ -1850,6 +2081,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.20-multi-agent",
       "name": "xAI",
       "model": "Grok 4.20 Multi-Agent (<= 200K)",
       "price": {
@@ -1858,6 +2090,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.20-multi-agent",
       "name": "xAI",
       "model": "Grok 4.20 Multi-Agent (> 200K)",
       "price": {
@@ -1866,6 +2099,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.3",
       "name": "xAI",
       "model": "Grok 4.3 (<= 200K)",
       "price": {
@@ -1874,6 +2108,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.3",
       "name": "xAI",
       "model": "Grok 4.3 (> 200K)",
       "price": {
@@ -1882,6 +2117,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.5",
       "name": "xAI",
       "model": "Grok 4.5 (<= 200K)",
       "price": {
@@ -1890,6 +2126,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.5",
       "name": "xAI",
       "model": "Grok 4.5 (> 200K)",
       "price": {
@@ -1898,6 +2135,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.6",
       "name": "xAI",
       "model": "Grok 4.6 (<= 200K)",
       "price": {
@@ -1906,6 +2144,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.6",
       "name": "xAI",
       "model": "Grok 4.6 (> 200K)",
       "price": {
@@ -1914,6 +2153,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.7",
       "name": "xAI",
       "model": "Grok 4.7 (<= 200K)",
       "price": {
@@ -1922,6 +2162,7 @@
       }
     },
     {
+      "id": "x-ai/grok-4.7",
       "name": "xAI",
       "model": "Grok 4.7 (> 200K)",
       "price": {

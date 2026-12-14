@@ -44,6 +44,7 @@ export default function PriceTable({
         baseCostMultiplier;
 
       return {
+        id: provider.id,
         provider: provider.name,
         model: provider.model,
         inputCost,

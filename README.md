@@ -10,7 +10,7 @@ Live at [llmprice.siddhesh.cc](https://llmprice.siddhesh.cc/).
 
 Prices are **not** committed as data. `/api` fetches
 [OpenRouter's model catalogue](https://openrouter.ai/api/v1/models) on demand,
-normalises it into this app's `{ name, model, price }` shape, and caches the result in
+normalises it into this app's `{ id, name, model, price }` shape, and caches the result in
 the Cloudflare edge cache for one hour. New models appear on their own; nothing has to
 be rebuilt or redeployed.
 
@@ -55,6 +55,7 @@ pnpm deploy     # build + wrangler deploy (worker: llm-price-calculator)
   "fetchedAt": "2026-12-14T03:53:23.217Z",
   "models": [
     {
+      "id": "openai/gpt-6.3-astra",
       "name": "OpenAI",
       "model": "GPT-6.3 Astra",
       "price": {
@@ -68,6 +69,9 @@ pnpm deploy     # build + wrangler deploy (worker: llm-price-calculator)
 
 When one or more providers had to be backfilled from the snapshot, the body also
 includes `partial: ["Provider", ...]`.
+
+Each model carries its OpenRouter id (`id`) alongside its display name. Token-tier
+rows (`(<= 200K)` / `(> 200K)`) share their parent model's id.
 
 Response headers: `X-Price-Source` (`upstream` or `snapshot`), `X-Prices-Fetched-At`
 (ISO timestamp of the upstream read), and `X-Price-Partial` (comma-separated providers
