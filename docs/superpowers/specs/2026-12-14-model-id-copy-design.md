@@ -13,18 +13,21 @@ the model name copy it.
 ## What it covers
 
 - Add `id` to `ProviderDetails`, the `/api` response, the snapshot, and the table row.
-- Clicking (or keyboard-activating) the model name copies the id to the clipboard.
-- No visible id text, no second line, no layout change: the affordance is the cell's
-  hover tooltip.
+- A small copy button next to the model name copies the id to the clipboard and shows a
+  tick while the copy is fresh.
+- No visible id text, no second line, no layout change: the row stays 44px tall.
 
 ## Approaches
 
-- **A — id shown under the name, with a copy icon (rejected by the owner).** Most
+- **A — id shown under the name, with a copy button (rejected by the owner).** Most
   discoverable, but needs a taller row, which breaks the fixed 44px height the Compare
   pinning uses.
-- **B — invisible, tooltip-only copy (chosen).** Zero layout change, zero risk to
-  pinning. The model name becomes a button with `title="Copy model id"`; the tooltip is
-  the only hint.
+- **B — invisible, tooltip-only copy on the name cell (chosen first, then revised).**
+  Zero layout change, zero risk to pinning, but no visible feedback, especially on touch.
+- **C — a small icon button next to the name (current).** The name is plain text again;
+  a 20px button in the same cell shows a copy icon, flips to a green tick for ~1.2s on
+  success (and an X on failure). Same row height, visible on touch, one icon of extra
+  width per row.
 
 ## Pipeline
 
@@ -42,13 +45,14 @@ the model name copy it.
 
 ## Copy behaviour
 
-- Model cell renders a `<button>` (not a bare `<span>`) wrapping the existing truncated
-  name; `title="Copy model id"`, `aria-label="Copy model id: <id>"`.
+- Model cell renders the truncated model name (with `title={model}`) followed by a 20px
+  icon `<button>`; `title="Copy model id"`, `aria-label="<model>. Copy model id <id>"`.
+  If the row has no id (stale payload), the name renders alone with no button.
 - `onClick` / Enter / Space → `navigator.clipboard.writeText(id)`.
-- Feedback without visible text: the tooltip title flips to `Copied` for ~1.2s, then
-  back; on failure, `Copy failed`. A visually hidden `aria-live="polite"` region
-  announces the same for screen readers. Row height, truncation and column widths are
-  unchanged.
+- The button shows a copy icon when idle, a green tick while copied (~1.2s), and an X on
+  failure; the tooltip reads `Copy model id`, `Copied`, or `Copy failed`, and a visually
+  hidden `aria-live="polite"` region announces the same for screen readers. Row height
+  and truncation are unchanged.
 - Clipboard API needs a secure context (HTTPS or localhost); both are true in
   production and in `pnpm dev`. No fallback (`execCommand`) is added.
 - Global search keeps matching provider + model and additionally matches the id, so
@@ -56,10 +60,7 @@ the model name copy it.
 
 ## Not included
 
-- No visible id column, no per-row copy button, no toast.
-- No visible success/failure feedback on touch devices: the tooltip is the only cue, so a
-  tap copies silently (owner chose tooltip-only). Failures are announced to screen
-  readers only.
+- No visible id column, no toast.
 - No id in the "Compare" pinning key.
 - No change to sorting.
 
@@ -68,5 +69,5 @@ the model name copy it.
 - `pnpm typecheck`, `pnpm lint`, `pnpm build`.
 - `/api` body spot-check: every model has `id`, tier rows share their id.
 - Snapshot check: `jq 'all(.models[]; has("id"))'` is true.
-- Manual: click a name → clipboard has the id, tooltip shows `Copied`; Enter on a
-  focused name does the same; search `openai/` filters correctly.
+- Manual: click the copy button → clipboard has the id, icon turns to a tick for ~1.2s;
+  Enter on a focused button does the same; search `openai/` filters correctly.

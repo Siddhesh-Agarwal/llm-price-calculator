@@ -1,5 +1,5 @@
 import type { Column, ColumnDef } from "@tanstack/react-table";
-import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react";
+import { ArrowDown, ArrowUp, ArrowUpDown, Check, Copy, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { formatCurrency } from "@/lib/utils";
 import type { PriceTableFields, Provider } from "@/types/util";
@@ -56,17 +56,33 @@ function ModelNameButton({ id, model }: { id?: string; model: string }) {
   }
 
   return (
-    <span className="inline-flex max-w-full items-center">
+    <span className="inline-flex max-w-full items-center gap-1">
+      <span
+        className="inline-block max-w-[9rem] truncate sm:max-w-[13rem] lg:max-w-[24rem]"
+        title={model}
+      >
+        {model}
+      </span>
       <button
         type="button"
         onClick={copyId}
-        title={
-          status === "idle" ? `${model} — copy model id` : COPY_TOOLTIPS[status]
-        }
+        title={COPY_TOOLTIPS[status]}
         aria-label={`${model}. Copy model id ${id}`}
-        className="inline-block max-w-[9rem] cursor-copy truncate text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50 sm:max-w-[13rem] lg:max-w-[24rem]"
+        className={
+          status === "copied"
+            ? "inline-flex size-5 shrink-0 items-center justify-center rounded-sm text-emerald-600 dark:text-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+            : status === "failed"
+              ? "inline-flex size-5 shrink-0 items-center justify-center rounded-sm text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+              : "inline-flex size-5 shrink-0 items-center justify-center rounded-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+        }
       >
-        {model}
+        {status === "copied" ? (
+          <Check className="size-3.5" strokeWidth={2.5} aria-hidden="true" />
+        ) : status === "failed" ? (
+          <X className="size-3.5" aria-hidden="true" />
+        ) : (
+          <Copy className="size-3" aria-hidden="true" />
+        )}
       </button>
       <span className="sr-only" aria-live="polite">
         {COPY_ANNOUNCEMENTS[status]}
