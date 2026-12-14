@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LLM Price Calculator
 
-## Getting Started
+A no-nonsense calculator for what a workload costs on the major LLM APIs. Pick a
+provider, model, token counts and a currency; it multiplies out input and output cost
+per million tokens.
 
-First, run the development server:
+Live at [llmprice.siddhesh.cc](https://llmprice.siddhesh.cc/).
+
+## How prices stay current
+
+Prices are **not** committed as data. `/api` fetches
+[OpenRouter's model catalogue](https://openrouter.ai/api/v1/models) on demand,
+normalises it into this app's `{ name, model, price }` shape, and caches the result in
+the Cloudflare edge cache for one hour. New models appear on their own; nothing has to
+be rebuilt or redeployed.
+
+Only these providers are surfaced: OpenAI, Claude, Google, Moonshot, Deepseek, Qwen,
+Z.ai, MiniMax, xAI. Batch/free variants, non-text models and zero-priced models are
+filtered out, and token-tiered pricing becomes labelled rows
+(`Gemini 4 Hydrogen (<= 200K)` / `(> 200K)`).
+
+`src/data/models.snapshot.json` is a fallback: if OpenRouter is unreachable or returns
+something unrecognisable, `/api` serves the snapshot and the UI says the prices are
+cached. If one provider disappears from the upstream response, only that provider falls
+back, and the UI names it.
+
+Refresh the snapshot by hand whenever you like:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm sync:prices
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+TanStack Start (React 19, Vite 8) on Cloudflare Workers via `@cloudflare/vite-plugin`,
+TanStack Router, TanStack Query, TanStack Table, Tailwind CSS v4, Vitest.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Commands
 
-## Learn More
+```bash
+pnpm install
+pnpm dev        # vite dev on :3000
+pnpm build      # production build into dist/
+pnpm preview    # run the built worker locally on :4173
+pnpm test       # vitest
+pnpm lint
+pnpm deploy     # build + wrangler deploy (worker: llm-price-calculator)
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Public API
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`GET /api` returns:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```json
+[
+  {
+    "name": "OpenAI",
+    "model": "GPT-6.3 Astra",
+    "price": {
+      "inputCostInDollarsPerMillionTokens": 8,
+      "outputCostInDollarsPerMillionTokens": 40
+    }
+  }
+]
+```
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Response headers: `X-Price-Source` (`upstream` or `snapshot`), `X-Prices-Fetched-At`
+(ISO timestamp of the upstream read), and `X-Price-Partial` (comma-separated providers
+filled in from the snapshot, only when non-empty). CORS is open.
