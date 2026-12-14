@@ -11,7 +11,7 @@ const SITE_URL = "https://llmprice.siddhesh.cc/";
 const SITE_TITLE = "LLM Price Calculator";
 const SITE_DESCRIPTION = "A Simple No-Nonsense LLM Price Calculator";
 
-const THEME_INIT_SCRIPT = `(function(){try{var m=window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.add(m?'dark':'light');document.documentElement.style.colorScheme=m?'dark':'light'}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var s=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;var t=(s==='dark'||s==='light')?s:(d?'dark':'light');document.documentElement.classList.add(t);document.documentElement.style.colorScheme=t}catch(e){}})();`;
 
 export const Route = createRootRoute({
   head: () => ({

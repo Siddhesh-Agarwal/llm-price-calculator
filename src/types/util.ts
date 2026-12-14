@@ -40,7 +40,7 @@ type NumberInputProps = {
   label: string;
   value: number;
   onChange: (value: number) => void;
-  min: number;
+  min?: number;
 };
 
 type SelectFieldProps = {
