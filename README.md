@@ -15,7 +15,7 @@ the Cloudflare edge cache for one hour. New models appear on their own; nothing 
 be rebuilt or redeployed.
 
 Only these providers are surfaced: OpenAI, Claude, Google, Moonshot, Deepseek, Qwen,
-Z.ai, MiniMax, xAI. Batch/free variants, non-text models and zero-priced models are
+Z.ai, MiniMax, xAI, Meta, Mistral. Batch/free variants, non-text models and zero-priced models are
 filtered out, and token-tiered pricing becomes labelled rows
 (`Gemini 4 Hydrogen (<= 200K)` / `(> 200K)`).
 

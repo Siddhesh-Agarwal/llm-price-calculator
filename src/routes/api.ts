@@ -14,7 +14,7 @@ import {
 } from "@/lib/prices";
 
 const UPSTREAM_URL = "https://openrouter.ai/api/v1/models";
-const CACHE_KEY = "https://llm-price.internal/v2/models";
+const CACHE_KEY = "https://llm-price.internal/v3/models";
 const CACHE_TTL_SECONDS = 3600;
 const FETCH_TIMEOUT_MS = 8000;
 

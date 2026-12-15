@@ -27,6 +27,8 @@ export const PROVIDERS: ReadonlyArray<{ key: string; label: Provider }> = [
   { key: "z-ai", label: "Z.ai" },
   { key: "minimax", label: "MiniMax" },
   { key: "x-ai", label: "xAI" },
+  { key: "meta-llama", label: "Meta" },
+  { key: "mistralai", label: "Mistral" },
 ];
 
 const PROVIDER_ORDER = new Map(

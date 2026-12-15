@@ -111,6 +111,10 @@ function providerDot(provider: Provider): string {
       return "bg-[#E8442E]";
     case "xAI":
       return "bg-[#55B3FF]";
+    case "Meta":
+      return "bg-[#0081FB]";
+    case "Mistral":
+      return "bg-[#FA520F]";
   }
 }
 

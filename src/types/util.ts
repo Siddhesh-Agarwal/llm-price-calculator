@@ -7,7 +7,9 @@ type Provider =
   | "Qwen"
   | "Z.ai"
   | "MiniMax"
-  | "xAI";
+  | "xAI"
+  | "Meta"
+  | "Mistral";
 type Unit = "Tokens" | "Words" | "Characters";
 type Pricing = {
   inputCostInDollarsPerMillionTokens: number;

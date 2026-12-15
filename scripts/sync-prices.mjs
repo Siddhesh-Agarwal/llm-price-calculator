@@ -18,6 +18,8 @@ const PROVIDERS = [
   ["z-ai", "Z.ai"],
   ["minimax", "MiniMax"],
   ["x-ai", "xAI"],
+  ["meta-llama", "Meta"],
+  ["mistralai", "Mistral"],
 ];
 
 const PROVIDER_LABELS = new Map(PROVIDERS);
